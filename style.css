@@ -307,6 +307,7 @@ h1, h2, h3, h4, p { margin: 0; }
   align-items: center;
   justify-content: space-between;
 }
+@media (min-width: 760px) { .nav-inner { gap: 1.5rem; } }
 .nav-mark {
   font-family: var(--font-serif);
   font-weight: 600;
