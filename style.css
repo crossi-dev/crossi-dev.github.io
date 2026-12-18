@@ -805,6 +805,6 @@ footer {
    instead of a hidden horizontal scroll. */
 @media (max-width: 759px) {
   .nav-inner { flex-wrap: wrap; height: auto; padding-block: 10px 8px; row-gap: 6px; }
-  .nav-links { order: 3; flex: 0 0 100%; margin-inline: 0; gap: 0.7rem; justify-content: space-between; }
-  .nav-links a { font-size: 0.875rem; }
+  .nav-links { order: 3; flex: 0 0 100%; margin-inline: 0; gap: 0.5rem; justify-content: space-between; }
+  .nav-links a { font-size: 0.8125rem; }
 }
