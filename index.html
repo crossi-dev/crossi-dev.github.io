@@ -4,22 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Carlos Rossi — AI Forward Deployment Engineer · Claude agents &amp; MCP</title>
-  <meta name="description" content="AI Forward Deployment Engineer. Building a 7-agent Claude assistant for an auto-insurance brokerage (163 merged PRs in 3 months) and Velora, a 61-tool MCP server live on Google Cloud Run. 3 pull requests merged into Mastra (26k★). Bilingual EN/ES · Remote · USD." />
+  <meta name="description" content="AI Forward Deployment Engineer. Building a 7-agent Claude assistant for an auto-insurance brokerage (163 merged PRs in 3 months) and Velora, an MCP server (61 live tools) live on Google Cloud Run. 3 pull requests merged into Mastra (30k★). Bilingual EN/ES · Remote · USD." />
   <meta name="author" content="Carlos Rossi" />
 
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Carlos Rossi" />
   <meta property="og:title" content="Carlos Rossi — AI Forward Deployment Engineer · Claude agents &amp; MCP" />
-  <meta property="og:description" content="AI Forward Deployment Engineer. Building a 7-agent Claude assistant for an auto-insurance brokerage and Velora, a 61-tool MCP server live on Google Cloud Run. " />
+  <meta property="og:description" content="AI Forward Deployment Engineer. Building a 7-agent Claude assistant for an auto-insurance brokerage and Velora, an MCP server (61 live tools) live on Google Cloud Run. " />
   <meta property="og:url" content="https://cv.somosvelora.com/" />
   <meta property="og:image" content="https://cv.somosvelora.com/assets/og-image.png" />
   <meta property="og:image:width" content="2400" />
   <meta property="og:image:height" content="1260" />
-  <meta property="og:image:alt" content="Carlos Rossi — AI Forward Deployment Engineer building Claude agent systems and Velora, a 61-tool MCP server." />
+  <meta property="og:image:alt" content="Carlos Rossi — AI Forward Deployment Engineer building Claude agent systems and Velora, an MCP server with 61 live tools." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Carlos Rossi — AI Forward Deployment Engineer · Claude agents &amp; MCP" />
-  <meta name="twitter:description" content="7-agent Claude assistant for an auto-insurance brokerage · Velora MCP server on Cloud Run · fixes merged into Mastra (26k★). Remote · USD." />
+  <meta name="twitter:description" content="7-agent Claude assistant for an auto-insurance brokerage · Velora MCP server on Cloud Run · fixes merged into Mastra (30k★). Remote · USD." />
   <meta name="twitter:image" content="https://cv.somosvelora.com/assets/og-image.png" />
   <meta name="theme-color" content="#FAF6EE" />
   <link rel="canonical" href="https://cv.somosvelora.com/" />
@@ -95,9 +95,9 @@
           <strong>7-agent Claude assistant for an auto-insurance brokerage</strong>
           (163 merged pull requests in 3 months). I also built Velora, an MCP server
           listed on <a href="https://glama.ai/mcp/servers/crossi-dev/velora-mcp" target="_blank" rel="noopener">Glama</a>
-          and live on Google Cloud Run: 61 tools Claude, ChatGPT and Gemini operate.
+          and live on Google Cloud Run: 61 live tools Claude, ChatGPT and Gemini operate.
           <strong>3 pull requests merged</strong> into
-          <a href="https://github.com/mastra-ai/mastra" target="_blank" rel="noopener">Mastra</a> (26k★).
+          <a href="https://github.com/mastra-ai/mastra" target="_blank" rel="noopener">Mastra</a> (30k★).
         </p>
 
         <div class="hero-actions" data-hero>
@@ -107,7 +107,7 @@
 
         <p class="hero-avail" data-hero>
           <span class="pulse-dot" aria-hidden="true"></span>
-          Available · Remote · US/EU friendly · USD
+          Available · Remote · US business hours · USD
         </p>
       </div>
 
@@ -119,9 +119,9 @@
         </div>
         <div class="hero-card-body">
           <div class="row"><span class="mut">$</span> mcp connect <span class="key">agents.somosvelora.com</span></div>
-          <div class="row"><span class="mut">→</span> auth: HMAC-SHA256 · multi-tenant</div>
-          <div class="row"><span class="mut">→</span> tools loaded: <span class="key">61</span> · packs: <span class="key">14</span></div>
-          <div class="row"><span class="mut">→</span> agents online: <span class="key">12+</span> over A2A</div>
+          <div class="row"><span class="mut">→</span> auth: per-tenant HMAC · multi-tenant</div>
+          <div class="row"><span class="mut">→</span> tools live: <span class="key">61</span> · MCP server</div>
+          <div class="row"><span class="mut">→</span> A2A: supervisor + <span class="key">8</span> sub-agents</div>
           <div class="row"><span class="mut">⚑</span> register_sale · emit_invoice · quote_shipping</div>
           <div class="row"><span class="ok">●</span> ready — operate a business from chat</div>
         </div>
@@ -179,7 +179,7 @@
         </h2>
         <p class="case-lead" data-reveal>
           A chat-first, multi-agent commerce platform for businesses in Argentina.
-          It exposes an MCP server with 61 tools covering the full commerce
+          It exposes a 62-tool MCP server (61 live) covering the full commerce
           cycle — and any MCP client can operate a business through it, with
           HMAC-authenticated, multi-tenant access. It is a showcase of the stack,
           live on Google Cloud Run at somosvelora.com.
@@ -245,11 +245,10 @@
 
       <div class="case-grid">
         <div class="case-cell" data-reveal>
-          <h3>61 tools, 14 packs</h3>
+          <h3>62 tools, 61 live</h3>
           <p>
             Fiscal invoicing (AFIP/ARCA), MercadoPago payments and payment links,
-            logistics (sandbox), catalog, sales, cash register, and WhatsApp messaging
-            via the Meta Cloud API.
+            logistics (sandbox), catalog, sales, cash register, and WhatsApp messaging.
           </p>
         </div>
         <div class="case-cell" data-reveal>
@@ -263,9 +262,10 @@
         <div class="case-cell" data-reveal>
           <h3>Built with production practices</h3>
           <p>
-            Next.js / TypeScript on Cloud Run with Postgres. Idempotent money-path
-            mutations, per-tenant isolation, webhook signature verification, async task
-            queues.
+            Re-platformed onto Google Cloud Run in 50 days (10s to 80s timeout), with
+            Cloud Build CI/CD and separate sandbox and production environments. An
+            adversarial security review found 4 critical/high issues; all 4 fixed the
+            same day with 237/237 tests green.
           </p>
         </div>
       </div>
@@ -283,8 +283,8 @@
       <div class="section-head">
         <h2 class="section-title" data-reveal>Also shipped</h2>
         <p class="section-sub" data-reveal>
-          Public, verifiable pieces of the same stack — real code and real
-          endpoints you can check, not a slide.
+          Public, verifiable pieces of the same stack — real code
+          you can check, not a slide.
         </p>
       </div>
 
@@ -292,12 +292,13 @@
         <article class="card" data-reveal>
           <div class="card-top">
             <h3 class="card-title">velora-mcp</h3>
-            <span class="badge badge-green"><span class="badge-dot"></span>Live</span>
+            <span class="badge">Public manifest</span>
           </div>
           <p class="card-desc">
             The Argentine commerce MCP server behind Velora: real AFIP/ARCA invoicing
-            (live CAE), MercadoPago, logistics (sandbox), catalog and WhatsApp — 61
-            tools across 14 packs behind one HMAC-authenticated, multi-tenant endpoint.
+            (live CAE), MercadoPago, logistics (sandbox), catalog and WhatsApp behind one
+            authenticated, per-tenant HMAC endpoint. The repository holds the public
+            manifest and docs; the hosted endpoint is currently offline.
           </p>
           <div class="card-links">
             <a class="link-arrow" href="https://github.com/crossi-dev/velora-mcp" target="_blank" rel="noopener">GitHub ↗</a>
@@ -311,9 +312,9 @@
             <span class="badge">MCP registry</span>
           </div>
           <p class="card-desc">
-            The pure, no-auth fiscal tools published as a standalone MCP server manifest —
-            registered so any MCP-compatible client can discover and connect over
-            Streamable HTTP.
+            Nine pure, no-auth tools for AI agents in Argentina (CUIT/CUIL and CBU
+            validation, AFIP QR, IVA split) published as a standalone MCP server manifest
+            over Streamable HTTP. The hosted endpoint is currently offline.
           </p>
           <div class="card-links">
             <a class="link-arrow" href="https://github.com/crossi-dev/latam-tools" target="_blank" rel="noopener">GitHub ↗</a>
@@ -326,20 +327,20 @@
             <span class="badge badge-green"><span class="badge-dot"></span>Live</span>
           </div>
           <p class="card-desc">
-            A document-extraction engine built for a client and deployed live on Cloud Run: PDFs go in,
-            structured and validated JSON comes out, enforced by <strong>deterministic
-            guardrails</strong> — a strict schema, shape validation on every response, and
-            fail-closed behaviour when a document doesn't conform. Node.js/TypeScript and
-            Express on Google Cloud Run, scale-to-zero.
+            PDF to validated JSON via LLMs on Google Cloud Run, built for a client. A
+            two-reader consensus pipeline with an arbiter model, deterministic guardrails on
+            identity numbers and calendar dates, and Zod-validated structured output.
+            30 pull requests merged into the client's repository under PR-only change
+            control, then handed over with a service account, API access and a written
+            business-rules spec.
           </p>
           <p class="card-desc">
-            I also built its evaluation harness, which scores model and prompt
-            combinations on <strong>accuracy, cost and latency together</strong> across 40
-            hand-verified documents. Two findings it produced: cutting 55% of the prompt
-            cost 0.3 points of accuracy (82.5% → 82.2%, same 736 fields), and the scorer
-            itself was dropping fully-failed documents out of the sample instead of
-            counting them as zero — a metric that only measures what the system produced
-            cannot see what it omitted.
+            I built its ground truth (48 documents, 1,758 fields verified by hand) and an
+            evaluation harness that scores model and prompt combinations on <strong>accuracy,
+            cost and latency together</strong>. It cut the cost of reading a document 14x,
+            from US$0.240 to US$0.017, measured over a 41-document, 257-page run. The audit
+            also found the scorer dropped documents the model failed on entirely instead of
+            counting them as errors.
           </p>
         </article>
 
@@ -350,12 +351,12 @@
           </div>
           <p class="card-desc">
             A security-focused Microsoft Teams agent over Outlook: mention
-            <span class="mono">@nanoclaw</span> in a chat and it reads your mail and
-            calendar, drafts emails, and creates events — with a fail-closed allow-list,
-            a write-confirmation gate on every send, and an untrusted-data envelope around
-            tool results. A Claude tool-use loop on the Microsoft 365 Agents SDK, using the
-            <span class="mono">olk</span> Outlook CLI, with secrets in GCP Secret Manager on
-            Cloud Run. Code is public.
+            <span class="mono">@nanoclaw</span> and it reads mail and calendar, drafts
+            emails and creates events. Four agent tools in a Claude tool-use loop of up to
+            6 steps on the Microsoft 365 Agents SDK, with a fail-closed user allow-list, a
+            confirmation gate so no write executes on the first request, untrusted-data
+            envelopes around tool results, recipient validation and secrets in Secret
+            Manager. Built for Cloud Run; not deployed to a shared Teams tenant.
           </p>
           <div class="card-links">
             <a class="link-arrow" href="https://github.com/crossi-dev/nanoclaw" target="_blank" rel="noopener">GitHub ↗</a>
@@ -365,12 +366,12 @@
         <article class="card" data-reveal>
           <div class="card-top">
             <h3 class="card-title">velora-track3</h3>
-            <span class="badge">Google AI Agents Challenge</span>
+            <span class="badge">Google for Startups AI Agents Challenge</span>
           </div>
           <p class="card-desc">
-            The multi-agent orchestration layer: a Supervisor plus 8 A2A sub-agents
-            (Ed25519-signed) on Google ADK, Vertex AI and Cloud Run — Velora's entry in
-            Google's international AI agent competition.
+            The multi-agent orchestration layer: a Supervisor plus 8 specialist A2A
+            sub-agents (Ed25519-signed) on Google ADK, Vertex AI and Cloud Run — Velora's
+            Track 3 entry in the Google for Startups AI Agents Challenge.
           </p>
           <div class="card-links">
             <a class="link-arrow" href="https://github.com/crossi-dev/velora-track3" target="_blank" rel="noopener">GitHub ↗</a>
@@ -462,9 +463,8 @@
             <span class="chip">Tested, reviewed, deployed</span>
             <span class="chip">Auth &amp; rate limiting</span>
             <span class="chip">Multi-tenant isolation</span>
-            <span class="chip">Idempotent money paths</span>
             <span class="chip">Fluent English</span>
-            <span class="chip">US time-zone friendly</span>
+            <span class="chip">US business hours</span>
           </div>
         </div>
       </div>
@@ -489,7 +489,7 @@
           </p>
           <p class="card-desc">
             <strong>Sworn Certified Translator of English</strong> — Universidad del
-            Aconcagua, Mendoza (2003–2008). English at a professional, near-native level.
+            Aconcagua, Mendoza (2004–2007). English at a professional, near-native level.
           </p>
         </div>
 
@@ -501,27 +501,27 @@
             (somosvelora.com) as a showcase.
           </p>
           <p class="card-desc">
-            <strong>Choreless — Backend Developer</strong> · 2025–2026 · Remote. Built and
-            maintained REST APIs in TypeScript and Node.js, designed relational schemas and
-            optimised SQL queries, and integrated MCP servers and AI agents into backend
-            services.
+            <strong>Choreless — Backend Developer</strong> · 2025–2026 · Remote. Shipped and
+            maintained REST APIs in TypeScript and Node.js in a live company codebase, and
+            extended it with MCP servers and AI agent integrations.
           </p>
           <p class="card-desc">
-            <strong>Open BSP — Remote (US)</strong> · 2024–2025. Wrote and tested prompts
-            for production AI agents.
+            <strong>Open BSP — Software Engineer, AI</strong> · Sep 2023 – Feb 2025 · Remote
+            (US company). Built backend features and production AI agents for front-desk and
+            customer-service workflows over WhatsApp; processed 2,000+ prescriptions through
+            the production customer-service bot.
           </p>
           <p class="card-desc">
-            <strong>Document-extraction engine (client project)</strong> · 2026 — present.
-            Deployed live, with an evaluation harness measuring
-            accuracy, cost and latency together.
+            <strong>Document-extraction engine (client project)</strong> · 2026. Deployed
+            live, with an evaluation harness measuring accuracy, cost and latency together.
           </p>
         </div>
 
         <div class="stack-group" data-reveal>
           <h3>Recognition</h3>
           <p class="card-desc">
-            Velora was entered in <strong>Google's international AI agent competition</strong>
-            (2026), built on Google ADK, the A2A protocol, Gemini, and Cloud Run.
+            Velora was entered in the <strong>Google for Startups AI Agents Challenge</strong>
+            (Track 3, 2026), built on Google ADK, the A2A protocol, Gemini, and Cloud Run.
           </p>
         </div>
 
@@ -539,7 +539,7 @@
           <p class="card-desc">
             Claude Code as a first-class workflow: specification, generation, rigorous
             review, and testing. It's how one developer shipped and operates a
-            61-tool MCP platform. I direct; the AI executes.
+            MCP platform with 61 live tools. I direct; the AI executes.
           </p>
         </div>
       </div>
@@ -564,7 +564,7 @@
       </div>
       <p class="contact-meta" data-reveal>
         <span class="pulse-dot" aria-hidden="true"></span>
-        Available · Remote · US/EU · USD
+        Available · Remote · US business hours · USD
       </p>
     </div>
   </section>
@@ -578,7 +578,7 @@
       <span class="sep">·</span>
       <span>AI Forward Deployment Engineer</span>
       <span class="sep">·</span>
-      <span>Remote · US/EU</span>
+      <span>Remote · US business hours</span>
       <a class="foot-mail" href="mailto:gestiones@somosvelora.com">gestiones@somosvelora.com</a>
     </div>
   </footer>

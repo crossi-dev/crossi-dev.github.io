@@ -793,3 +793,11 @@ footer {
   color: var(--color-green);
 }
 .contact-actions { justify-content: center; margin-top: 0.4rem; }
+
+/* Phones: wrap the nav links to a second row so every link is visible
+   instead of a hidden horizontal scroll. */
+@media (max-width: 759px) {
+  .nav-inner { flex-wrap: wrap; height: auto; padding-block: 10px 8px; row-gap: 6px; }
+  .nav-links { order: 3; flex: 0 0 100%; margin-inline: 0; gap: 1rem; justify-content: space-between; }
+  .nav-links a { font-size: 0.875rem; }
+}
