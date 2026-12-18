@@ -307,7 +307,6 @@ h1, h2, h3, h4, p { margin: 0; }
   align-items: center;
   justify-content: space-between;
 }
-@media (min-width: 760px) { .nav-inner { gap: 1.5rem; } }
 .nav-mark {
   font-family: var(--font-serif);
   font-weight: 600;
@@ -333,7 +332,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .nav-links::-webkit-scrollbar { display: none; }
 .nav-links a { white-space: nowrap; }
 @media (min-width: 760px) {
-  .nav-links { gap: 2.25rem; overflow-x: visible; margin-inline: 0; }
+  .nav-links { gap: 2.25rem; overflow-x: visible; margin-inline: 2rem; }
 }
 .nav-links a {
   font-size: 0.9375rem;
@@ -794,10 +793,18 @@ footer {
 }
 .contact-actions { justify-content: center; margin-top: 0.4rem; }
 
+/* On short viewports the fixed #nav (73px) can overlap .contact-title when the
+   page is scrolled to its true bottom, because .contact's bottom padding is
+   sized off viewport WIDTH (12vw) and stays large even when height is small.
+   Shrink it with a height-aware clamp so the title always clears the nav. */
+@media (max-height: 800px) {
+  .contact { padding-bottom: clamp(32px, 8vh, 100px); }
+}
+
 /* Phones: wrap the nav links to a second row so every link is visible
    instead of a hidden horizontal scroll. */
 @media (max-width: 759px) {
   .nav-inner { flex-wrap: wrap; height: auto; padding-block: 10px 8px; row-gap: 6px; }
-  .nav-links { order: 3; flex: 0 0 100%; margin-inline: 0; gap: 1rem; justify-content: space-between; }
+  .nav-links { order: 3; flex: 0 0 100%; margin-inline: 0; gap: 0.7rem; justify-content: space-between; }
   .nav-links a { font-size: 0.875rem; }
 }
