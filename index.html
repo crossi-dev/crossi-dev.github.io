@@ -94,8 +94,7 @@
           I build client-facing AI agent systems side by side with the client — currently a
           <strong>7-agent Claude assistant for an auto-insurance brokerage</strong>
           (163 merged pull requests in 3 months). I also built Velora, an MCP server
-          listed on <a href="https://glama.ai/mcp/servers/crossi-dev/velora-mcp" target="_blank" rel="noopener">Glama</a>
-          and live on Google Cloud Run: 61 live tools Claude, ChatGPT and Gemini operate.
+          live on Google Cloud Run: 61 live tools Claude, ChatGPT and Gemini operate.
           <strong>3 pull requests merged</strong> into
           <a href="https://github.com/mastra-ai/mastra" target="_blank" rel="noopener">Mastra</a> (30k★).
         </p>
@@ -118,7 +117,7 @@
           <span class="label">mcp · velora</span>
         </div>
         <div class="hero-card-body">
-          <div class="row"><span class="mut">$</span> mcp connect <span class="key">agents.somosvelora.com</span></div>
+          <div class="row"><span class="mut">$</span> mcp connect <span class="key">tools.somosvelora.com/api/mcp</span></div>
           <div class="row"><span class="mut">→</span> auth: per-tenant HMAC · multi-tenant</div>
           <div class="row"><span class="mut">→</span> tools live: <span class="key">61</span> · MCP server</div>
           <div class="row"><span class="mut">→</span> A2A: supervisor + <span class="key">8</span> sub-agents</div>
@@ -298,11 +297,10 @@
             The Argentine commerce MCP server behind Velora: real AFIP/ARCA invoicing
             (live CAE), MercadoPago, logistics (sandbox), catalog and WhatsApp behind one
             authenticated, per-tenant HMAC endpoint. The repository holds the public
-            manifest and docs; the hosted endpoint is currently offline.
+            manifest and docs; a public demo endpoint runs at tools.somosvelora.com.
           </p>
           <div class="card-links">
             <a class="link-arrow" href="https://github.com/crossi-dev/velora-mcp" target="_blank" rel="noopener">GitHub ↗</a>
-            <a class="link-arrow" href="https://glama.ai/mcp/servers/crossi-dev/velora-mcp" target="_blank" rel="noopener">Listed on Glama ↗</a>
           </div>
         </article>
 
@@ -314,7 +312,7 @@
           <p class="card-desc">
             Nine pure, no-auth tools for AI agents in Argentina (CUIT/CUIL and CBU
             validation, AFIP QR, IVA split) published as a standalone MCP server manifest
-            over Streamable HTTP. The hosted endpoint is currently offline.
+            over Streamable HTTP, served at tools.somosvelora.com/api/mcp/public.
           </p>
           <div class="card-links">
             <a class="link-arrow" href="https://github.com/crossi-dev/latam-tools" target="_blank" rel="noopener">GitHub ↗</a>
