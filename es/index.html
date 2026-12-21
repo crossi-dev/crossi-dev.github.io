@@ -334,9 +334,10 @@
           </div>
           <p class="card-desc">
             PDF a JSON validado vía LLMs sobre Google Cloud Run, construido para un
-            cliente. Un pipeline de consenso de dos lectores con un modelo árbitro,
-            guardrails determinísticos sobre números de identidad y fechas de calendario,
-            y salida estructurada validada con Zod. 30 pull requests mergeados en el
+            cliente. Dos lecturas independientes de modelos comparadas campo por campo
+            para detectar el desacuerdo (un modelo árbitro opcional desempata), guardrails
+            determinísticos sobre números de identidad y fechas de calendario para decidir
+            qué sale, y salida estructurada validada con Zod. 30 pull requests mergeados en el
             repositorio del cliente bajo control de cambios solo por PR, y luego entregado
             con una cuenta de servicio, acceso a la API y una especificación escrita de
             las reglas de negocio.
