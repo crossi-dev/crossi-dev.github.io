@@ -327,9 +327,11 @@
             <span class="badge badge-green"><span class="badge-dot"></span>Live</span>
           </div>
           <p class="card-desc">
-            PDF to validated JSON via LLMs on Google Cloud Run, built for a client. A
-            two-reader consensus pipeline with an arbiter model, deterministic guardrails on
-            identity numbers and calendar dates, and Zod-validated structured output.
+            PDF to validated JSON via LLMs on Google Cloud Run, built for a client. Two
+            independent model reads compared field by field to surface disagreement (an
+            optional arbiter model breaks ties), deterministic guardrails on identity
+            numbers and calendar dates to decide what ships, and Zod-validated structured
+            output.
             30 pull requests merged into the client's repository under PR-only change
             control, then handed over with a service account, API access and a written
             business-rules spec.
