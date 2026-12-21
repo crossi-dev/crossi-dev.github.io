@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Carlos Rossi — AI Forward Deployment Engineer · Claude agents &amp; MCP</title>
-  <meta name="description" content="AI Forward Deployment Engineer. Building a 7-agent Claude assistant for an auto-insurance brokerage (4,100+ commits and 163 merged PRs since September 2026) and Velora, a business-platform demo with an MCP server (61 live tools) on Google Cloud Run. 3 pull requests merged into Mastra (30k★). Bilingual EN/ES · Remote · USD." />
+  <meta name="description" content="AI Forward Deployment Engineer. Building a 7-agent Claude assistant for an auto-insurance brokerage (4,100+ commits and 163 merged PRs since September 2026) and Velora, a business-platform demo on Google Cloud Run whose public MCP demo serves 50 tools. 3 pull requests merged into Mastra (30k★). Bilingual EN/ES · Remote · USD." />
   <meta name="author" content="Carlos Rossi" />
 
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Carlos Rossi" />
   <meta property="og:title" content="Carlos Rossi — AI Forward Deployment Engineer · Claude agents &amp; MCP" />
-  <meta property="og:description" content="AI Forward Deployment Engineer. Building a 7-agent Claude assistant for an auto-insurance brokerage and Velora, a business-platform demo with an MCP server (61 live tools) on Google Cloud Run. " />
+  <meta property="og:description" content="AI Forward Deployment Engineer. Building a 7-agent Claude assistant for an auto-insurance brokerage and Velora, a business-platform demo on Google Cloud Run whose public MCP demo serves 50 tools." />
   <meta property="og:url" content="https://cv.somosvelora.com/" />
   <meta property="og:image" content="https://cv.somosvelora.com/assets/og-image.png" />
   <meta property="og:image:width" content="2400" />
   <meta property="og:image:height" content="1260" />
-  <meta property="og:image:alt" content="Carlos Rossi — AI Forward Deployment Engineer building Claude agent systems and Velora, a demo MCP server with 61 live tools." />
+  <meta property="og:image:alt" content="Carlos Rossi — AI Forward Deployment Engineer building Claude agent systems and Velora, a business-platform demo with a 50-tool public MCP demo." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Carlos Rossi — AI Forward Deployment Engineer · Claude agents &amp; MCP" />
   <meta name="twitter:description" content="7-agent Claude assistant for an auto-insurance brokerage · Velora MCP server on Cloud Run · fixes merged into Mastra (30k★). Remote · USD." />
@@ -94,8 +94,8 @@
           I build reliable AI for narrow workflows where a mistake is expensive: the scope
           stays small and a check sits in front of every risky step. Currently a
           <strong>7-agent Claude assistant for an auto-insurance brokerage</strong>
-          (4,100+ commits and 163 merged PRs since September 2026) and Velora, a business-platform demo with an
-          MCP server of 61 live tools. <strong>3 pull requests merged</strong> into
+          (4,100+ commits and 163 merged PRs since September 2026) and Velora, a business-platform demo whose
+          public MCP demo serves 50 tools. <strong>3 pull requests merged</strong> into
           <a href="https://github.com/mastra-ai/mastra" target="_blank" rel="noopener">Mastra</a> (30k★).
         </p>
 
@@ -117,9 +117,9 @@
           <span class="label">mcp · velora</span>
         </div>
         <div class="hero-card-body">
-          <div class="row"><span class="mut">$</span> mcp connect <span class="key">somosvelora.com/api/mcp</span></div>
-          <div class="row"><span class="mut">→</span> auth: per-tenant HMAC · multi-tenant</div>
-          <div class="row"><span class="mut">→</span> tools live: <span class="key">61</span> · MCP server</div>
+          <div class="row"><span class="mut">$</span> mcp connect <span class="key">tools.somosvelora.com/api/mcp</span></div>
+          <div class="row"><span class="mut">→</span> auth: none · public demo, sample data</div>
+          <div class="row"><span class="mut">→</span> tools live: <span class="key">50</span> · MCP demo</div>
           <div class="row"><span class="mut">→</span> A2A: supervisor + <span class="key">8</span> sub-agents</div>
           <div class="row"><span class="mut">⚑</span> register_sale · emit_invoice · quote_shipping</div>
           <div class="row"><span class="ok">●</span> ready — operate a demo business from chat</div>
@@ -179,10 +179,11 @@
         </h2>
         <p class="case-lead" data-reveal>
           A business-platform demo for small shops in Argentina, with no real customers.
-          It exposes a 62-tool MCP server (61 live) on Google Cloud Run, with MercadoPago
-          and AFIP/ARCA invoicing integrations; any MCP client can operate the demo
-          business through it, with HMAC-authenticated, multi-tenant access. Destructive
-          tool calls are refused without explicit confirmation.
+          Its MCP server runs on Google Cloud Run with MercadoPago and AFIP/ARCA invoicing
+          integrations, behind HMAC-authenticated, multi-tenant access; destructive tool
+          calls are refused without explicit confirmation. A free public demo endpoint
+          serves 50 tools with the production schemas over sample data, so any MCP client
+          can operate the demo business.
         </p>
       </div>
 
@@ -245,11 +246,11 @@
 
       <div class="case-grid">
         <div class="case-cell" data-reveal>
-          <h3>62 tools, 61 live</h3>
+          <h3>50 tools in the public demo</h3>
           <p>
             Fiscal invoicing (AFIP/ARCA), MercadoPago payments and payment links,
             logistics (sandbox), catalog, sales, cash register, and WhatsApp messaging.
-            Destructive calls are refused without explicit confirmation.
+            In the demo, tools with real side effects refuse instead of faking a result.
           </p>
         </div>
         <div class="case-cell" data-reveal>
@@ -577,7 +578,7 @@
           <p class="card-desc">
             Claude Code as a first-class workflow: specification, generation, rigorous
             review, and testing. It's how one developer shipped a
-            demo MCP platform with 61 live tools. I direct; the AI executes.
+            demo MCP platform with a 50-tool public endpoint. I direct; the AI executes.
           </p>
         </div>
       </div>
