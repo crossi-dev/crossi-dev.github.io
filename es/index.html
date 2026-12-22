@@ -163,8 +163,8 @@
             regla estricta de no adivinar.
           </p>
           <p class="card-desc">
-            <strong>4.100+ commits y 163 PRs mergeados desde septiembre de 2026</strong>, un cambio
-            por revisión con un revisor independiente, respaldados por 629 archivos de test y un
+            <strong>4.100+ commits y 163 PRs mergeados desde septiembre de 2026</strong>,
+            respaldados por 629 archivos de test y un
             harness de evaluación con el modelo real. Los mails del cliente y sus sesiones de uso
             reales se volvieron arreglos y un flujo de regresión de 15 escenarios y 130 pasos.
             Node.js, TypeScript, Express, SQLite, React 19, sobre Google Cloud (VM, Caddy, systemd)
@@ -186,7 +186,7 @@
           Un demo de plataforma de negocio para comercios chicos de Argentina, sin clientes
           reales. Su servidor MCP corre en Google Cloud Run con integraciones de MercadoPago y
           facturación AFIP/ARCA, detrás de acceso multi-tenant autenticado por HMAC; las
-          herramientas destructivas se rechazan sin confirmación explícita. Un endpoint de
+          herramientas destructivas están marcadas como tales en el esquema. Un endpoint de
           demo público y gratuito ofrece 50 herramientas con los esquemas de producción sobre
           datos de muestra, así que cualquier cliente MCP puede consultar el negocio demo.
         </p>
@@ -270,9 +270,9 @@
           <h3>Prácticas de producción, en un demo</h3>
           <p>
             Migrada a Google Cloud Run en 50 días (de 10 s a 80 s de timeout), con CI/CD
-            en Cloud Build y entornos separados de sandbox y producción. Una revisión de
-            seguridad adversarial encontró 4 problemas críticos/altos; los 4 se arreglaron
-            el mismo día con 237/237 tests en verde.
+            en Cloud Build y entornos separados de sandbox y producción. Una auditoría
+            de pagos y de separación entre negocios, en varias rondas, llevó a corregir 4 fallas
+            altas en un día, incluida una lectura que podía exponer datos de clientes de otro negocio.
           </p>
         </div>
       </div>
@@ -346,9 +346,9 @@
           <p class="card-desc">
             Armé su ground truth (48 documentos, 1.758 campos verificados a mano) y un
             harness de evaluación que puntúa combinaciones de modelo y prompt en
-            <strong>precisión, costo y latencia juntos</strong>. Redujo 14 veces el costo de
-            leer un documento, de US$0,240 a US$0,017, medido sobre una corrida de 41
-            documentos y 257 páginas. La auditoría también encontró que el scorer descartaba
+            <strong>precisión, costo y latencia juntos</strong>. En un banco
+            de 13 documentos difíciles, dos configuraciones de modelos lograron el mismo 91,2% de
+            acierto por campo, una de ellas a un quinto del costo (US$0,016 contra US$0,086 por documento). La auditoría también encontró que el scorer descartaba
             los documentos que el modelo fallaba por completo en vez de contarlos como errores.
           </p>
         </article>
@@ -547,7 +547,7 @@
             (somosvelora.com). Un demo, sin clientes reales.
           </p>
           <p class="card-desc">
-            <strong>Choreless — Backend Developer</strong> · 2025–2026 · Remoto. Entregó y
+            <strong>Choreless — Backend Developer</strong> · 2020–2025 · Remoto. Entregó y
             mantuvo APIs REST en TypeScript y Node.js en el código de una empresa en
             producción, y lo extendió con servidores MCP e integraciones de agentes de IA.
           </p>

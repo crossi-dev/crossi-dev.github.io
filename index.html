@@ -157,9 +157,8 @@
             confirmation card the broker approves, under a strict never-guess rule.
           </p>
           <p class="card-desc">
-            <strong>4,100+ commits and 163 merged PRs since September 2026</strong>, one
-            change per review with an independent reviewer, backed by 629 test files and a
-            real-model evaluation harness. The client's emails and real usage sessions became
+            <strong>4,100+ commits and 163 merged PRs since September 2026</strong>,
+            backed by 629 test files and a real-model evaluation harness. The client's emails and real usage sessions became
             fixes and a 15-scenario, 130-step regression flow. Node.js, TypeScript, Express,
             SQLite, React 19, on Google Cloud (VM, Caddy, systemd) with Google login, a signed
             WhatsApp webhook and nightly backups.
@@ -180,8 +179,8 @@
         <p class="case-lead" data-reveal>
           A business-platform demo for small shops in Argentina, with no real customers.
           Its MCP server runs on Google Cloud Run with MercadoPago and AFIP/ARCA invoicing
-          integrations, behind HMAC-authenticated, multi-tenant access; destructive tool
-          calls are refused without explicit confirmation. A free public demo endpoint
+          integrations, behind HMAC-authenticated, multi-tenant access; destructive tools
+          are flagged as such in the tool schema. A free public demo endpoint
           serves 50 tools with the production schemas over sample data, so any MCP client
           can query the demo business.
         </p>
@@ -265,9 +264,9 @@
           <h3>Production practices, in a demo</h3>
           <p>
             Re-platformed onto Google Cloud Run in 50 days (10s to 80s timeout), with
-            Cloud Build CI/CD and separate sandbox and production environments. An
-            adversarial security review found 4 critical/high issues; all 4 fixed the
-            same day with 237/237 tests green.
+            Cloud Build CI/CD and separate sandbox and production environments. A
+            multi-round audit of payments and tenant isolation led to 4 high-severity fixes in
+            one day, including a read that could expose another business's customer data.
           </p>
         </div>
       </div>
@@ -340,8 +339,9 @@
           <p class="card-desc">
             I built its ground truth (48 documents, 1,758 fields verified by hand) and an
             evaluation harness that scores model and prompt combinations on <strong>accuracy,
-            cost and latency together</strong>. It cut the cost of reading a document 14x,
-            from US$0.240 to US$0.017, measured over a 41-document, 257-page run. The audit
+            cost and latency together</strong>. On a
+            13-document benchmark of hard cases, two model setups reached the same 91.2% field
+            accuracy, one of them at one fifth of the cost (US$0.016 against US$0.086 per document). The audit
             also found the scorer dropped documents the model failed on entirely instead of
             counting them as errors.
           </p>
@@ -540,7 +540,7 @@
             (somosvelora.com). A demo with no real customers.
           </p>
           <p class="card-desc">
-            <strong>Choreless — Backend Developer</strong> · 2025–2026 · Remote. Shipped and
+            <strong>Choreless — Backend Developer</strong> · 2020–2025 · Remote. Shipped and
             maintained REST APIs in TypeScript and Node.js in a live company codebase, and
             extended it with MCP servers and AI agent integrations.
           </p>
