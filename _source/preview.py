@@ -50,7 +50,7 @@ addEventListener('hashchange',show);show()}"""
 out.write_text(f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portafolio de Carlos Rossi</title>
-<meta name="claude:search" content="Private preview of a developer's portfolio website, in English and Spanish: a calendar of counted work days, project pages with illustrations, open source, experience and contact.">
+<meta name="claude:search" content="Private preview of a developer's portfolio website, in English and Spanish: project pages with illustrations, open source, experience and contact.">
 <style>{css}</style></head><body>
 {"".join(parts)}
 <script>{js}</script></body></html>''', encoding="utf-8")

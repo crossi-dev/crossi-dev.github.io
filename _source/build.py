@@ -29,38 +29,10 @@ def month(d): return f"{MON[d.month-1]} {d.year}" if L == "en" else f"{MES[d.mon
 def day(d): return f"{MON[d.month-1]} {d.day}, {d.year}" if L == "en" else f"{d.day} de {MES[d.month-1]} de {d.year}"
 def a(url, text): return f'<a href="{url}">{text}</a>'
 
-NAMES = [("velora", "Velora"), ("mapp", "Mapp AI Autos"), ("lectores", None), ("juego", "Planet Escaper"), ("otros", None)]
-CVAR = dict(velora="velora", mapp="mapp", lectores="readers", juego="game", otros="other")
+NAMES = [("velora", "Velora"), ("mapp", "Mapp AI Autos"), ("lectores", None), ("juego", "Planet Escaper")]
+CVAR = dict(velora="velora", mapp="mapp", lectores="readers", juego="game")
 def pname(k):
-    return {"lectores": t("Document readers", "Lectores de documentos"), "otros": t("Other projects", "Otros proyectos")}.get(k) or dict(NAMES)[k]
-HALF = dt.date(2026, 7, 26)  # on a phone the calendar is split in two
-
-def calendar(start=None, end=None, cls=""):
-    """One square per day, Monday on top."""
-    s, g = 20, 5
-    start = start or N["first"] - dt.timedelta(N["first"].weekday())
-    cells, labels, seen = [], [], set()
-    d = start
-    end = end or N["last"]
-    while d <= end:
-        w, r = divmod((d - start).days, 7)
-        x, y = w * (s + g), 26 + r * (s + g)
-        c = N["top"].get(d)
-        if d >= N["first"]:
-            if c:
-                top = c
-                cells.append(f'<rect x="{x}" y="{y}" width="{s}" height="{s}" rx="4" fill="var(--{CVAR[top]})"/>')
-            else:
-                cells.append(f'<rect x="{x}" y="{y}" width="{s}" height="{s}" rx="4" fill="#fff" fill-opacity=".13"/>')
-        if d.day <= 7 and d.weekday() == 0 and d.month not in seen:
-            seen.add(d.month)
-            labels.append(f'<text x="{x}" y="15">{(MON if L=="en" else MES)[d.month-1][:3]}</text>')
-        d += dt.timedelta(1)
-    width = ((end - start).days // 7 + 1) * (s + g) - g
-    alt = t(f"Calendar from {day(N['first'])} to {day(N['last'])}. {N['days']} of {N['span']} days have commits.",
-            f"Calendario del {day(N['first'])} al {day(N['last'])}. {N['days']} de {N['span']} días tienen commits.")
-    return f'<svg class="{cls}" viewBox="0 0 {width} {26+7*(s+g)-g}" role="img" aria-label="{alt}">{"".join(labels)}{"".join(cells)}</svg>'
-
+    return {"lectores": t("Document readers", "Lectores de documentos")}.get(k) or dict(NAMES)[k]
 # ---------------------------------------------------------------- page shell
 def page(path, title, desc, top, body, home=False):
     up = "../" * path.count("/")
@@ -149,17 +121,16 @@ def measures(k):
     """(figure, label) pairs for the size of a project; only what has been counted."""
     p = P[k]
     return [(n(p["app"] + p["testloc"]), t("lines of code", "líneas de código")), (n(p["testloc"]), t("of those lines are tests", "de esas líneas son pruebas")),
-            (n(p["tests"]), t("test files", "archivos de prueba")), (n(p["prs"]), t("merged pull requests", "pull requests integrados")),
-            (n(p["commits"]), t("commits", "commits")), (n(p["days"]), t("days with commits", "días con commits"))]
+            (n(p["tests"]), t("test files", "archivos de prueba")), (n(p["prs"]), t("merged pull requests", "pull requests integrados"))]
 def effort(k):
     p = P[k]
-    return t(f"{n(p['app'] + p['testloc'])} lines of code, tests included. {n(p['commits'])} commits on {p['days']} days since {month(p['first'])}.",
-             f"{n(p['app'] + p['testloc'])} líneas de código, con sus pruebas. {n(p['commits'])} commits en {p['days']} días desde {month(p['first'])}.")
+    return t(f"{n(p['app'] + p['testloc'])} lines of code, tests included. Started in {month(p['first'])}.",
+             f"{n(p['app'] + p['testloc'])} líneas de código, con sus pruebas. Empezó en {month(p['first'])}.")
 def size_block(items, note):
     return f'''<section class="sec"><div class="wrap"><h2>{t("Its size","Su tamaño")}</h2><ul class="nums plain">{"".join(f"<li><b>{x}</b> <span>{y}</span></li>" for x, y in items)}</ul>
 <p class="how plain">{note}</p></div></section>'''
-COUNTED = lambda: t("Lines leave out blanks, comments, generated files, dependencies, data and documents. Commits leave out merges, bots and other people's work. I write software with Claude Code, which is why the counts are high.",
-                    "Las líneas no cuentan las vacías, los comentarios, los archivos generados, las dependencias, los datos ni los documentos. Los commits no cuentan merges, bots ni trabajo de otras personas. Escribo software con Claude Code, y por eso los números son altos.")
+COUNTED = lambda: t("Lines leave out blanks, comments, generated files, dependencies, data and documents. I write software with Claude Code, which is why the counts are high.",
+                    "Las líneas no cuentan las vacías, los comentarios, los archivos generados, las dependencias, los datos ni los documentos. Escribo software con Claude Code, y por eso los números son altos.")
 def size(k):
     team = t("The readers are a team project, and I wrote about 60% of their lines. ", "Los lectores son un trabajo en equipo, y escribí cerca del 60% de sus líneas. ") if k == "lectores" else ""
     return size_block(measures(k), team + COUNTED())
@@ -191,11 +162,6 @@ def rows(items): return '<ul class="rows">' + "".join(f"<li><div>{x}</div><div>{
 def home():
     path = "" if L == "en" else "es/"
     up = "../" * path.count("/")
-    keys = [k for k, _ in NAMES if k in N["present"]]
-    stats = [(n(N["days"]), t("days with commits since March 4", "días con commits desde el 4 de marzo")),
-             (t(f"{N['weeks']} of {N['all_weeks']}", f"{N['weeks']} de {N['all_weeks']}"), t("weeks with commits", "semanas con commits")),
-             (n(N["weekend"]), t("of those days were a Saturday or a Sunday", "de esos días fueron sábado o domingo")),
-             (n(N["long_days"]), t("of them have ten hours or more between the first commit and the last", "tienen diez horas o más entre el primer commit y el último"))]
     top = f'''<header class="top" id="top"><div class="wrap">@NAV@
 <div class="hero"><h1>Carlos Rossi</h1>
 <p class="role">{t("AI engineer and full-stack developer. I build AI products end to end and keep them running in production.",
@@ -203,12 +169,7 @@ def home():
 <p class="lede">{t("That means the agents, the app people use, the database underneath and the servers it runs on. Three of my projects are live today: one runs commerce from a chat, one is built for the daily work of a car insurance brokerage, and one reads insurance paperwork.",
 "Eso incluye los agentes, la aplicación que usa la gente, la base de datos y los servidores. Tres de mis proyectos están en producción hoy: uno maneja un comercio desde un chat, otro está hecho para el trabajo diario de un productor de seguros de autos y otro lee papeles de seguros.")}</p>
 <div class="actions"><a class="btn solid" href="#featured">{t("See the projects","Ver los proyectos")}</a><a class="btn" href="{up}assets/Carlos-Rossi-CV.pdf">{t("Download my CV (PDF)","Descargar mi CV (PDF, en inglés)")}</a><a class="btn" href="{GH}">GitHub</a></div></div>
-<div class="days">{calendar(cls="long")}{calendar(end=HALF, cls="half")}{calendar(start=HALF + dt.timedelta(1), cls="half")}
-<ul class="key">{"".join(f'<li><i style="background:var(--{CVAR[k]})"></i>{pname(k)}</li>' for k in keys)}</ul>
-<ul class="nums">{"".join(f"<li><b>{x}</b> <span>{y}</span></li>" for x, y in stats)}</ul>
-<p class="how">{t(f"That is {n(N['commits'])} commits in all, and the longest run was {N['run'][0]} days in a row, from May 2 to 21. Each square is a day between {day(N['first'])} and {day(N['last'])}, in the color of the project with the most commits that day. I counted only my own commits on the main branch of my repositories, without merges, bots or duplicates. The code is written with Claude Code, and that explains the pace.",
-f"Son {n(N['commits'])} commits en total, y la racha más larga fue de {N['run'][0]} días seguidos, del 2 al 21 de mayo. Cada cuadrado es un día entre el {day(N['first'])} y el {day(N['last'])}, con el color del proyecto que tuvo más commits ese día. Conté solo mis commits en la rama principal de mis repositorios, sin merges, bots ni duplicados. El código está escrito con Claude Code, y eso explica el ritmo.")}</p>
-</div></div></header>'''
+</div></header>'''
     case = lambda slug, txt: f'<a class="more" href="{slug}/">{txt}</a>'
     b = '<div id="featured">'
     b += proj("work", "velora", "Velora", t("Founder and sole developer. Live in production on Google Cloud.", "Fundador y único desarrollador. En producción en Google Cloud."),
@@ -248,7 +209,8 @@ f"Son {n(N['commits'])} commits en total, y la racha más larga fue de {N['run']
     b += f'''<section class="sec soft" id="stack"><div class="wrap"><h2>{t("What I work with","Con qué trabajo")}</h2>''' + rows([
       (f"<h3>{t('Agents','Agentes')}</h3>", t("Claude, Gemini and OpenAI APIs, MCP, A2A, Google ADK, Vertex AI, evaluation against real models, Claude Code", "APIs de Claude, Gemini y OpenAI, MCP, A2A, Google ADK, Vertex AI, evaluación contra modelos reales, Claude Code")),
       (f"<h3>{t('Product','Producto')}</h3>", "TypeScript, Node.js, React 19, Next.js, Express, Tailwind CSS, PostgreSQL, Prisma, SQLite, Zod"),
-      (f"<h3>{t('Running it','Operación')}</h3>", t("Google Cloud, Cloud Run, Docker, Linux, CI/CD, automated tests, Playwright, monitoring", "Google Cloud, Cloud Run, Docker, Linux, CI/CD, pruebas automáticas, Playwright, monitoreo"))]) + "</div></section>"
+      (f"<h3>{t('Running it','Operación')}</h3>", t("Google Cloud, Cloud Run, Docker, Linux, CI/CD, automated tests, Playwright, monitoring", "Google Cloud, Cloud Run, Docker, Linux, CI/CD, pruebas automáticas, Playwright, monitoreo"))]) + f'''<p class="how plain">{t(f"I write software with Claude Code. From {day(N['first']).split(',')[0]} to {day(N['last'])}, that came to {n(N['commits'])} commits on {N['days']} days.",
+      f"Escribo software con Claude Code. Del {day(N['first']).rsplit(' de ',1)[0]} al {day(N['last'])} fueron {n(N['commits'])} commits en {N['days']} días.")}</p></div></section>'''
     page(path, t("Carlos Rossi: AI engineer and full-stack developer", "Carlos Rossi: ingeniero de IA y desarrollador full stack"),
          t(f"I build AI products end to end and keep them running in production. Velora, Mapp AI Autos and an engine that reads documents.",
            f"Construyo productos con IA de punta a punta y los mantengo en producción. Velora, Mapp AI Autos y un motor que lee documentos."), top, b, home=True)

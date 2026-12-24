@@ -37,7 +37,7 @@ nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 26px;padding-block:14px
 nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:520}
 nav a:hover{text-decoration:underline}
 nav .me{margin-inline-end:auto;font-weight:700;font-stretch:112%}
-.hero{padding-block:clamp(28px,6vw,76px) clamp(30px,4vw,48px);display:grid;gap:18px}
+.hero{padding-block:clamp(28px,6vw,76px) clamp(40px,6vw,76px);display:grid;gap:18px}
 .hero .role{font-size:clamp(20px,2.4vw,27px);line-height:1.35;font-weight:560;max-width:30em}
 .hero .lede{font-size:clamp(17px,1.6vw,20px);max-width:38em;color:var(--on-blue-2)}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
@@ -45,20 +45,13 @@ nav .me{margin-inline-end:auto;font-weight:700;font-stretch:112%}
 .btn:hover{text-decoration:underline}
 .top .btn.solid,.end .btn.solid{background:#fff;color:#0f1330;border-color:#fff}
 
-/* Calendar of counted days */
-.days{padding-block:0 clamp(34px,5vw,60px)}
-.days svg{width:100%}.days .half{display:none}
-.days text{fill:#dfe4ff;font:500 12px Archivo,system-ui,sans-serif}
-.key{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:14px;font-size:15px;color:var(--on-blue-2)}
-.key li{white-space:nowrap;display:flex;align-items:center;gap:8px}
-.key i{width:13px;height:13px;border-radius:3px;flex:none}
+/* Size of a project */
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 28px;margin-top:30px}
 .nums b{display:block;font-size:clamp(32px,4.4vw,54px);line-height:1.05;font-weight:700;font-stretch:112%;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .nums span{display:block;margin-top:4px;font-size:15.5px;line-height:1.4;color:var(--on-blue-2);max-width:17em}
 .how{margin-top:26px;font-size:15px;line-height:1.55;color:var(--on-blue-2);max-width:56em}
 .nums.plain{display:flex;flex-wrap:wrap;gap:22px 52px}.nums.plain span,.how.plain{color:var(--ink-2)}
 @media (max-width:760px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:640px){.days .long{display:none}.days .half{display:block}.days .half+.half{margin-top:12px}.days text{font-size:17px}}
 
 /* Projects */
 .proj{padding-block:clamp(52px,8vw,104px);border-bottom:1px solid var(--line)}
