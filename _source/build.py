@@ -234,6 +234,7 @@ f"Son {n(N['commits'])} commits en total, y la racha más larga fue de {N['run']
       (f"<h3>{t('13 more projects','Otros 13 proyectos')}</h3>", '<p class="prs" style="margin-top:0">' + "".join(pr(*o) for o in others) + "</p>")]) + "</div></section>"
     b += f'''<section class="sec soft" id="shipped"><div class="wrap"><h2>{t("Other projects","Otros proyectos")}</h2>''' + rows([
       (f"<h3>{a(GH+'/nanoclaw','nanoclaw')}</h3>", t("A Microsoft Teams bot that reads Outlook mail and calendar, and asks before it sends or books anything. TypeScript and Claude.", "Un bot de Microsoft Teams que lee el mail y el calendario de Outlook, y pregunta antes de mandar o agendar algo. TypeScript y Claude.")),
+      (f"<h3>{a(GH+'/velora-mcp-demo','velora-mcp-demo')}</h3>", t("A public MCP server with an invented shop, to try Velora's tools from Claude, ChatGPT or Gemini. No sign-up and no API key.", "Un servidor MCP público con un comercio inventado, para probar las herramientas de Velora desde Claude, ChatGPT o Gemini. Sin registro ni clave.")),
       (f"<h3>{a(GH+'/latam-tools','latam-tools')}</h3>", t("Nine free MCP tools for Argentine tax IDs, bank accounts, VAT and invoices.", "Nueve herramientas MCP gratuitas para CUIT, CBU, IVA y facturas."))]) + "</div></section>"
     b += f'''<section class="sec" id="background"><div class="wrap"><h2>{t("Experience","Experiencia")}</h2>''' + rows([
       (t("<h3>Insursoft</h3><p>Forward Deployed Engineer<br>2025 to present, remote</p>", "<h3>Insursoft</h3><p>Forward Deployed Engineer<br>2025 a hoy, remoto</p>"),
