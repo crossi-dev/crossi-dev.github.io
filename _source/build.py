@@ -167,7 +167,7 @@ def video(slug, up, poster_alt, note):
     langs = [(L, True), ("es" if L == "en" else "en", False)]
     tracks = "".join(f'<track kind="{"subtitles" if l == "es" else "captions"}" srclang="{l}" label="{dict(en="English", es="Español")[l]}" src="{up}assets/video/{slug}.{l}.vtt"{" default" if d and l == "es" else ""}>' for l, d in langs)
     return f'''<section class="sec soft"><div class="wrap"><h2>{t("Watch it work","Miralo funcionando")}</h2>
-<video class="film" controls playsinline preload="none" width="1920" height="1080" poster="{up}assets/video/{slug}.webp" aria-label="{poster_alt}"><source src="{up}assets/video/{slug}.mp4" type="video/mp4">{tracks}</video>
+<video class="film" controls playsinline preload="metadata" width="1920" height="1080" poster="{up}assets/video/{slug}.webp" aria-label="{poster_alt}"><source src="{up}assets/video/{slug}.mp4" type="video/mp4">{tracks}</video>
 <p class="how plain">{note}</p></div></section>'''
 
 def proj(id_, color, title, meta, body, points, eff, links, pic):
