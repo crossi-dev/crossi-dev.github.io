@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.600
+Velora: a shop run from one conversation. Built by Carlos Rossi, sole founder and developer.
+
+00:00:04.600 --> 00:00:10.345
+A shop owner runs the business by chatting. The app speaks Argentine Spanish.
+
+00:00:10.345 --> 00:00:13.646
+“How many Imperial mate gourds are left?” Eighteen.
+
+00:00:13.646 --> 00:00:19.972
+Then a sale, in one sentence: “I sold 2 Mate Imperial to Lucía Fernández.”
+
+00:00:19.972 --> 00:00:23.215
+Velora finds the customer, the product and the price, and drafts the sale.
+
+00:00:23.215 --> 00:00:26.401
+Nothing is saved until the owner confirms.
+
+00:00:26.401 --> 00:00:29.103
+One tap and it is saved: two gourds, 49,000 pesos.
+
+00:00:29.103 --> 00:00:34.135
+Stock drops from 18 to 16…
+
+00:00:34.135 --> 00:00:39.859
+…and the sale is in the cash register.
+
+00:00:39.859 --> 00:00:43.855
+Behind the chat: a supervisor and eight specialist agents, talking over A2A.
+
+00:00:43.855 --> 00:00:49.063
+Each agent has its own skills and its own signed identity.
+
+00:00:49.063 --> 00:00:53.869
+The same shop is also an MCP server. 61 live tools for Claude, ChatGPT or Gemini.
+
+00:00:53.869 --> 00:00:58.713
+One order from start to finish: find the customer and the product.
+
+00:00:58.713 --> 00:01:04.788
+[TEST PAYMENT] A payment link opens as a form the owner reviews first.
+
+00:01:04.788 --> 00:01:08.512
+[TEST PAYMENT] The MercadoPago link is ready to send.
+
+00:01:08.512 --> 00:01:11.828
+[TEST PAYMENT] Velora waits for the payment…
+
+00:01:11.828 --> 00:01:14.183
+[TEST PAYMENT] …and the order is paid.
+
+00:01:14.183 --> 00:01:18.846
+[TEST INVOICE] The electronic invoice comes back with its tax authorization code.
+
+00:01:18.846 --> 00:01:21.702
+[SIMULATED] Shipping with Andreani runs in simulated mode: a quote…
+
+00:01:21.702 --> 00:01:26.642
+[SIMULATED] …and a label with its tracking number.
+
+00:01:26.642 --> 00:01:31.245
+[SIMULATED] Receipt, items and shipment, together on one card.
+
+00:01:31.245 --> 00:01:39.245
+One supervisor and eight agents over A2A. 61 live MCP tools. somosvelora.com. Recorded on a local copy with an invented shop; the chat sale runs on built-in rules, without the AI model; payment, tax and courier services are simulated. The agent map and tool panel were drawn for this video from the app's own responses.

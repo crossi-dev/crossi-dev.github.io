@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velora, by Carlos Rossi</title>
+<meta name="description" content="How I built Velora on my own: a supervisor, eight specialist agents, an MCP server with 61 live tools and integrations with payments, invoicing and WhatsApp.">
+<link rel="canonical" href="https://cv.somosvelora.com/velora/">
+<link rel="alternate" hreflang="en" href="https://cv.somosvelora.com/velora/">
+<link rel="alternate" hreflang="es" href="https://cv.somosvelora.com/es/velora/">
+<link rel="alternate" hreflang="x-default" href="https://cv.somosvelora.com/velora/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Carlos Rossi">
+<meta property="og:title" content="Velora, by Carlos Rossi">
+<meta property="og:description" content="How I built Velora on my own: a supervisor, eight specialist agents, an MCP server with 61 live tools and integrations with payments, invoicing and WhatsApp.">
+<meta property="og:url" content="https://cv.somosvelora.com/velora/">
+<meta property="og:image" content="https://cv.somosvelora.com/assets/og-image.png">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:image:alt" content="Carlos Rossi, AI engineer and full-stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2036d6">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/favicon-180.png">
+<link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="case" style="--c:var(--velora)"><div class="wrap"><nav aria-label="Main">
+<a class="me" href="../">Carlos Rossi</a>
+<a href="../#featured">Projects</a>
+<a href="../#open-source">Open source</a>
+<a href="../#background">Experience</a>
+<a href="#contact">Contact</a>
+<a href="../es/velora/" hreflang="es" lang="es">Español</a>
+</nav><div class="hero"><h1>Velora</h1><p class="role">Commerce run by agents, from the first message to the shipment.</p><div class="actions"><a class="btn solid" href="https://somosvelora.com">Open Velora</a><a class="btn" href="https://github.com/crossi-dev/velora-mcp-demo">Try its tools</a></div>
+<dl class="facts"><div><dt>My role</dt><dd>Founder and sole developer</dd></div><div><dt>Status</dt><dd>Live in production since 2026</dd></div><div><dt>Code</dt><dd>Private, with public parts</dd></div><div><dt>Since</dt><dd>March 2026</dd></div></dl></div></div></header>
+<main id="main">
+<section class="proj" style="--c:var(--velora)"><div class="wrap"><div class="text"><h2>What it does</h2><p>I built Velora to show, end to end, what a shop run by agents can do. The owner writes in a chat, the way you'd text an employee. The agents look up the catalog, register the sale, charge, invoice and prepare the delivery.</p><p>A customer can also write to the shop on WhatsApp, and an agent takes the order. The owner sees sales, stock and cash in the same place.</p><p>MercadoPago links are real and can be paid. The connection with the shipping company (Andreani) runs in its test mode.</p></div>
+<figure class="pic"><p class="bubble">Sold two backpacks to Ana. Send her the payment link.</p>
+<ol class="flow"><li><b>Catalog</b><span>Finds the product, its price and the stock</span></li><li><b>Sales</b><span>Registers the sale and updates the stock</span></li><li><b>Payments</b><span>Creates a MercadoPago link</span></li><li><b>Messages</b><span>Sends it to Ana on WhatsApp</span></li><li><b>Invoicing</b><span>Prepares the ARCA electronic invoice</span></li><li><b>Shipping</b><span>Quotes and prepares the delivery</span></li></ol>
+<figcaption>What one message sets in motion. Illustration with sample data.</figcaption></figure></div></section>
+<section class="sec soft"><div class="wrap"><h2>Watch it work</h2>
+<video class="film" controls playsinline preload="none" width="1920" height="1080" poster="../assets/video/velora.webp" aria-label="Velora in one minute and 39 seconds, without sound"><source src="../assets/video/velora.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="../assets/video/velora.en.vtt"><track kind="subtitles" srclang="es" label="Español" src="../assets/video/velora.es.vtt"></video>
+<p class="how plain">1:39, no sound, captions on screen. Recorded on a local copy with an invented shop. The payment, the invoice and the shipment are simulated, and the chat sale runs on Velora's built-in rules, without the AI model.</p></div></section>
+<section class="sec"><div class="wrap"><h2>Its size</h2><ul class="nums plain"><li><b>249,499</b> <span>lines of code</span></li><li><b>75,663</b> <span>of those lines are tests</span></li><li><b>423</b> <span>test files</span></li><li><b>91</b> <span>merged pull requests</span></li><li><b>4,132</b> <span>commits</span></li><li><b>88</b> <span>days with commits</span></li></ul>
+<p class="how plain">Lines leave out blanks, comments, generated files, dependencies, data and documents. Commits leave out merges, bots and other people's work. I write software with Claude Code, which is why the counts are high.</p></div></section>
+<section class="sec soft"><div class="wrap cols"><h2>How it is built</h2><div class="pic" style="--c:var(--velora)"><ul class="arch"><li><b>Agents</b><span>A supervisor and eight specialists: payments, invoicing, shipping, sales, cash, stock, messages and customers. They talk over the A2A protocol. Google ADK.</span></li><li><b>Models</b><span>The supervisor answers with Claude Haiku and moves to Gemini if Claude fails. The other agents run on Gemini, on Vertex AI.</span></li><li><b>Tools</b><span>An MCP server with 61 live tools and authentication, open to Claude, ChatGPT and Gemini.</span></li><li><b>App and data</b><span>Next.js 16, React 19, TypeScript, PostgreSQL, Prisma.</span></li><li><b>Outside systems</b><span>MercadoPago, ARCA electronic invoicing, WhatsApp Cloud API, Andreani.</span></li><li><b>Running it</b><span>Cloud Run, Cloud Build, monitoring, 11 incident guides.</span></li></ul></div></div></section>
+<section class="sec"><div class="wrap cols"><h2>The hard problems</h2><div class="hard"><div><h3>Agents that prove who they are</h3><p>The agents call each other over plain web requests, so each one has to know who is asking. Every agent signs its messages with its own Ed25519 key and publishes the public half. The keys that let an outside client in are derived per shop, so a key for one shop is no use in another.</p></div><div><h3>A payment is confirmed only once</h3><p>MercadoPago can report the same payment more than once, and a second job checks for payments that were never reported. Both use the same key for each payment, so whichever arrives first confirms it and the other does nothing.</p></div><div><h3>Finding what people mean</h3><p>Someone asks for “a bag for my back” and the catalog says “backpack”. Each shop has its own semantic index in Vertex AI Search, and the search falls back to plain words if that service fails.</p></div><div><h3>Not every message needs a model</h3><p>A stock question or a price change follows fixed rules first. Only what the rules can't settle reaches a model, which keeps the common cases fast and predictable.</p></div><div><h3>A public copy that never pretends</h3><p>Anyone can connect to the public demo server. Reading tools answer with sample data. Tools that would charge, invoice or send a message refuse and explain why, instead of returning a made-up success.</p></div></div></div></section>
+<section class="sec soft"><div class="wrap"><h2>Velora from Claude and ChatGPT</h2>
+<p class="intro">Two real conversations with the same shop, over the open MCP standard. The product speaks Spanish.</p>
+<div class="shots"><figure><img src="../assets/velora-claude.webp" width="720" height="947" loading="lazy" alt="Claude is asked to load 15 units of mate at 150 pesos. It answers that the product does not exist yet and asks which supplier it comes from before creating it."><figcaption>Claude is asked to load stock of a product that isn't in the catalog. It says so and asks for the supplier instead of inventing one.</figcaption></figure>
+<figure><img src="../assets/velora-chatgpt.webp" width="720" height="492" loading="lazy" alt="Table that ChatGPT shows with five products, their prices and their stock."><figcaption>ChatGPT reads the catalog, with prices and stock.</figcaption></figure></div></div></section>
+<section class="sec"><div class="wrap"><h2>The public parts</h2><ul class="rows"><li><div><h3><a href="https://github.com/crossi-dev/velora-mcp-demo">velora-mcp-demo</a></h3></div><div>A public server with 50 of Velora's tools over sample data, open without an account. Connect any MCP client to <b>tools.somosvelora.com/api/mcp</b>.</div></li><li><div><h3><a href="https://github.com/crossi-dev/velora-track3">velora-track3</a></h3></div><div>The code of the agent layer as I entered it in the Google for Startups AI Agents Challenge, Track 3, in June 2026. The product has moved on since then.</div></li><li><div><h3><a href="https://github.com/crossi-dev/velora-mcp">velora-mcp</a></h3></div><div>Documentation for the production MCP server and its tools.</div></li></ul></div></section>
+<section class="sec soft"><div class="wrap"><p class="meta">Next project</p><h2><a href="../mapp-ai-autos/">Mapp AI Autos</a></h2></div></section>
+</main>
+<footer class="end" id="contact"><div class="wrap">
+<h2>Let's talk</h2>
+<p class="lede">I'm looking for a team that builds products with AI and wants someone who takes them all the way to production. I'm in Mendoza, Argentina (GMT-3), and I work US business hours, remotely.</p>
+<div class="actions"><a class="btn solid" href="mailto:gestiones@somosvelora.com">gestiones@somosvelora.com</a><a class="btn" href="../assets/Carlos-Rossi-CV.pdf">Download my CV (PDF)</a></div>
+<div class="foot"><span>© 2026 Carlos Rossi</span><a href="https://github.com/crossi-dev">GitHub</a><a href="../">Home</a></div>
+</div></footer>
+</body>
+</html>

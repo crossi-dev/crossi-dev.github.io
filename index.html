@@ -1,717 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Carlos Rossi — AI Forward Deployment Engineer · Claude agents &amp; MCP</title>
-  <meta name="description" content="AI Forward Deployment Engineer. Building a 7-agent Claude assistant for an auto-insurance brokerage (4,100+ commits and 163 merged PRs since September 2026) and Velora, a business-platform demo on Google Cloud Run whose public MCP demo serves 50 tools. 3 pull requests merged into Mastra (30k★). Bilingual EN/ES · Remote · USD." />
-  <meta name="author" content="Carlos Rossi" />
-
-  <!-- Open Graph / Twitter -->
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Carlos Rossi" />
-  <meta property="og:title" content="Carlos Rossi — AI Forward Deployment Engineer · Claude agents &amp; MCP" />
-  <meta property="og:description" content="AI Forward Deployment Engineer. Building a 7-agent Claude assistant for an auto-insurance brokerage and Velora, a business-platform demo on Google Cloud Run whose public MCP demo serves 50 tools." />
-  <meta property="og:url" content="https://cv.somosvelora.com/" />
-  <meta property="og:image" content="https://cv.somosvelora.com/assets/og-image.png" />
-  <meta property="og:image:width" content="2400" />
-  <meta property="og:image:height" content="1260" />
-  <meta property="og:image:alt" content="Carlos Rossi — AI Forward Deployment Engineer building Claude agent systems and Velora, a business-platform demo with a 50-tool public MCP demo." />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Carlos Rossi — AI Forward Deployment Engineer · Claude agents &amp; MCP" />
-  <meta name="twitter:description" content="7-agent Claude assistant for an auto-insurance brokerage · Velora MCP server on Cloud Run · fixes merged into Mastra (30k★). Remote · USD." />
-  <meta name="twitter:image" content="https://cv.somosvelora.com/assets/og-image.png" />
-  <meta name="theme-color" content="#FAF6EE" />
-  <link rel="canonical" href="https://cv.somosvelora.com/" />
-
-  <!-- Icons -->
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="assets/favicon-180.png" />
-
-  <!-- Type: Fraunces (editorial serif) + DM Sans (body) + JetBrains Mono — Velora's exact families -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-
-  <!-- GSAP + ScrollTrigger via CDN (static-compatible, progressive enhancement) -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-
-  <link rel="stylesheet" href="style.css" />
-
-  <!-- JSON-LD: Person schema for rich indexing / sharing -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Carlos Rossi",
-    "url": "https://cv.somosvelora.com/",
-    "jobTitle": "AI Forward Deployment Engineer",
-    "email": "mailto:gestiones@somosvelora.com",
-    "knowsLanguage": ["en", "es"],
-    "knowsAbout": [
-      "Model Context Protocol (MCP)",
-      "AI Agents",
-      "Multi-Agent Systems",
-      "A2A Protocol",
-      "Google ADK",
-      "TypeScript",
-      "Next.js",
-      "Google Cloud Run"
-    ]
-  }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos Rossi: AI engineer and full-stack developer</title>
+<meta name="description" content="I build AI products end to end and keep them running in production. Velora, Mapp AI Autos and an engine that reads documents.">
+<link rel="canonical" href="https://cv.somosvelora.com/">
+<link rel="alternate" hreflang="en" href="https://cv.somosvelora.com/">
+<link rel="alternate" hreflang="es" href="https://cv.somosvelora.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://cv.somosvelora.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Carlos Rossi">
+<meta property="og:title" content="Carlos Rossi: AI engineer and full-stack developer">
+<meta property="og:description" content="I build AI products end to end and keep them running in production. Velora, Mapp AI Autos and an engine that reads documents.">
+<meta property="og:url" content="https://cv.somosvelora.com/">
+<meta property="og:image" content="https://cv.somosvelora.com/assets/og-image.png">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:image:alt" content="Carlos Rossi, AI engineer and full-stack developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2036d6">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Carlos Rossi", "url": "https://cv.somosvelora.com/", "jobTitle": "AI Engineer and Full-Stack Developer", "email": "mailto:gestiones@somosvelora.com", "sameAs": ["https://github.com/crossi-dev"], "address": {"@type": "PostalAddress", "addressLocality": "Mendoza", "addressCountry": "AR"}, "knowsLanguage": ["en", "es"], "knowsAbout": ["AI agents", "Multi-agent systems", "Model Context Protocol", "TypeScript", "Node.js", "React", "PostgreSQL", "Google Cloud"]}</script>
 </head>
 <body>
-
-  <a class="skip-link" href="#main">Skip to main content</a>
-
-  <!-- ============================ NAV ============================ -->
-  <nav id="nav" aria-label="Primary">
-    <div class="nav-inner">
-      <a href="#top" class="nav-mark" aria-label="Carlos Rossi — home">Carlos&nbsp;Rossi</a>
-      <div class="nav-links">
-        <a href="#featured">Work</a>
-        <a href="#shipped">Projects</a>
-        <a href="#stack">Stack</a>
-        <a href="#background">Background</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <span class="nav-cta">
-        <a class="btn btn-primary" href="mailto:gestiones@somosvelora.com?subject=Project%20inquiry">Get in touch</a>
-      </span>
-    </div>
-  </nav>
-
-  <!-- ============================ HERO ============================ -->
-  <header class="hero" id="top">
-    <div class="wrap hero-grid">
-      <div class="hero-lead">
-        <h1 class="hero-name" data-hero>Carlos&nbsp;Rossi</h1>
-        <p class="hero-role" data-hero>AI Forward Deployment Engineer · Claude agents &amp; MCP · TypeScript/Node</p>
-
-        <p class="hero-pitch" data-hero>
-          I build reliable AI for narrow workflows where a mistake is expensive: the scope
-          stays small and a check sits in front of every risky step. Currently a
-          <strong>7-agent Claude assistant for an auto-insurance brokerage</strong>
-          (4,100+ commits and 163 merged PRs since September 2026) and Velora, a business-platform demo whose
-          public MCP demo serves 50 tools. <strong>3 pull requests merged</strong> into
-          <a href="https://github.com/mastra-ai/mastra" target="_blank" rel="noopener">Mastra</a> (30k★).
-        </p>
-
-        <div class="hero-actions" data-hero>
-          <a class="btn btn-primary" href="#featured">See the work ↓</a>
-          <a class="btn btn-ghost" href="https://github.com/crossi-dev" target="_blank" rel="noopener">GitHub ↗</a>
-        </div>
-
-        <p class="hero-avail" data-hero>
-          <span class="pulse-dot" aria-hidden="true"></span>
-          Available · Remote · US business hours · USD
-        </p>
-      </div>
-
-      <!-- Proof panel: a live MCP connection echoing Velora's surface -->
-      <aside class="hero-card" data-hero aria-hidden="true">
-        <div class="hero-card-bar">
-          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-          <span class="label">mcp · velora</span>
-        </div>
-        <div class="hero-card-body">
-          <div class="row"><span class="mut">$</span> mcp connect <span class="key">tools.somosvelora.com/api/mcp</span></div>
-          <div class="row"><span class="mut">→</span> auth: none · public demo, sample data</div>
-          <div class="row"><span class="mut">→</span> tools live: <span class="key">50</span> · MCP demo</div>
-          <div class="row"><span class="mut">→</span> A2A: supervisor + <span class="key">8</span> sub-agents</div>
-          <div class="row"><span class="mut">⚑</span> query_catalog · quote_shipping · validate_cuit</div>
-          <div class="row"><span class="ok">●</span> ready — query a demo business from chat</div>
-        </div>
-      </aside>
-    </div>
-  </header>
-
-  <main id="main">
-  <!-- ============================ FEATURED ============================ -->
-  <section class="section" id="featured">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title" data-reveal>Featured project</h2>
-        <p class="section-sub" data-reveal>
-          Client project, flagship one of two. The code is private; no public link.
-        </p>
-      </div>
-      <div class="cards" style="grid-template-columns:1fr">
-        <article class="card" data-reveal>
-          <div class="card-top">
-            <h3 class="card-title">Mapp AI Autos — Forward Deployed Engineer</h3>
-            <span class="badge">Sep 2026 – present</span>
-          </div>
-          <p class="card-desc">
-            A multi-agent assistant over web chat and WhatsApp for an anonymous
-            auto-insurance broker (client project, private code, no public link), built side
-            by side with the broker as product authority: the broker brings the business
-            need, I scope it small and ship it.
-          </p>
-          <p class="card-desc">
-            <strong>7 Claude agents</strong> (Anthropic API, Sonnet and Haiku) that quote
-            coverage, issue, cancel and renew policies with PDFs, and log collections and
-            claims. <strong>Human-in-the-loop by design:</strong> every write goes through a
-            confirmation card the broker approves, under a strict never-guess rule.
-          </p>
-          <p class="card-desc">
-            <strong>4,100+ commits and 163 merged PRs since September 2026</strong>,
-            backed by 629 test files and a real-model evaluation harness. The client's emails and real usage sessions became
-            fixes and a 15-scenario, 130-step regression flow. Node.js, TypeScript, Express,
-            SQLite, React 19, on Google Cloud (VM, Caddy, systemd) with Google login, a signed
-            WhatsApp webhook and nightly backups.
-          </p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================ CASE STUDY / PROOF ============================ -->
-  <section class="section case" id="work">
-    <div class="wrap">
-      <div class="case-head">
-        <p class="eyebrow on-dark" data-reveal>Flagship two · demo, no real customers</p>
-        <h2 class="case-title" data-reveal>
-          Velora — where Claude, ChatGPT &amp; Gemini operate a business over MCP
-        </h2>
-        <p class="case-lead" data-reveal>
-          A business-platform demo for small shops in Argentina, with no real customers.
-          Its MCP server runs on Google Cloud Run with MercadoPago and AFIP/ARCA invoicing
-          integrations, behind HMAC-authenticated, multi-tenant access; destructive tools
-          are flagged as such in the tool schema. A free public demo endpoint
-          serves 50 tools with the production schemas over sample data, so any MCP client
-          can query the demo business.
-        </p>
-      </div>
-
-      <!-- REAL VISUAL EVIDENCE — captured from the live product -->
-      <figure class="proof proof-wide" data-reveal>
-        <div class="browser">
-          <div class="browser-bar">
-            <span class="tl"></span><span class="tl"></span><span class="tl"></span>
-            <a class="url mono" href="https://somosvelora.com" target="_blank" rel="noopener">somosvelora.com</a>
-          </div>
-          <picture>
-            <source srcset="assets/velora-integrations.webp" type="image/webp" />
-            <img
-              src="assets/velora-integrations.png"
-              width="1440" height="1410"
-              loading="eager" fetchpriority="high" decoding="async"
-              alt="Velora's product: Claude, ChatGPT and Gemini each operating the same business over MCP — selling, reading the live catalog with prices and stock, and generating a payment link." />
-          </picture>
-        </div>
-        <figcaption>
-          The same MCP server, three clients. Claude sells and sends a MercadoPago
-          link; ChatGPT reads the live catalog; Gemini queries sales — all over the
-          open MCP standard, against one demo business.
-        </figcaption>
-      </figure>
-
-      <div class="proof-pair">
-        <figure class="proof" data-reveal>
-          <div class="browser">
-            <div class="browser-bar">
-              <span class="tl"></span><span class="tl"></span><span class="tl"></span>
-              <a class="url mono" href="https://somosvelora.com" target="_blank" rel="noopener">somosvelora.com</a>
-            </div>
-            <picture>
-              <source srcset="assets/velora-landing-desktop.webp" type="image/webp" />
-              <img
-                src="assets/velora-landing-desktop.png"
-                width="1440" height="900"
-                loading="lazy" decoding="async"
-                alt="Velora landing page: a chat-first commerce assistant answering a customer about catalog stock in real time." />
-            </picture>
-          </div>
-          <figcaption>Chat-first surface — the assistant answers a customer about catalog &amp; stock in real time.</figcaption>
-        </figure>
-
-        <figure class="proof proof-phone" data-reveal>
-          <div class="device">
-            <picture>
-              <source srcset="assets/velora-landing-mobile.webp" type="image/webp" />
-              <img
-                src="assets/velora-landing-mobile.png"
-                width="390" height="844"
-                loading="lazy" decoding="async"
-                alt="Velora on mobile: the same chat-first commerce assistant, responsive on a phone." />
-            </picture>
-          </div>
-          <figcaption>Mobile — same surface, responsive.</figcaption>
-        </figure>
-      </div>
-
-      <div class="case-grid">
-        <div class="case-cell" data-reveal>
-          <h3>50 tools in the public demo</h3>
-          <p>
-            Fiscal invoicing (AFIP/ARCA), MercadoPago payments and payment links,
-            logistics (sandbox), catalog, sales, cash register, and WhatsApp messaging.
-            In the demo, tools with real side effects refuse instead of faking a result.
-          </p>
-        </div>
-        <div class="case-cell" data-reveal>
-          <h3>Multi-agent over A2A</h3>
-          <p>
-            A supervisor + specialized sub-agents communicating over the A2A protocol,
-            with signed agent identities (Ed25519), orchestrated with Google ADK and
-            Gemini.
-          </p>
-        </div>
-        <div class="case-cell" data-reveal>
-          <h3>Production practices, in a demo</h3>
-          <p>
-            Re-platformed onto Google Cloud Run in 50 days (10s to 80s timeout), with
-            Cloud Build CI/CD and separate sandbox and production environments. A
-            multi-round audit of payments and tenant isolation led to 4 high-severity fixes in
-            one day, including a read that could expose another business's customer data.
-          </p>
-        </div>
-      </div>
-
-      <div class="case-actions" data-reveal>
-        <a class="btn btn-on-dark" href="https://somosvelora.com" target="_blank" rel="noopener">Open the product ↗</a>
-        <a class="btn btn-ghost on-dark" href="https://github.com/crossi-dev/velora-mcp" target="_blank" rel="noopener">velora-mcp on GitHub ↗</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================ ALSO SHIPPED ============================ -->
-  <section class="section divider-top" id="shipped">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title" data-reveal>Also shipped</h2>
-        <p class="section-sub" data-reveal>
-          Public, verifiable pieces of the same stack — real code
-          you can check, not a slide.
-        </p>
-      </div>
-
-      <div class="cards">
-        <article class="card" data-reveal>
-          <div class="card-top">
-            <h3 class="card-title">velora-mcp</h3>
-            <span class="badge">Public manifest</span>
-          </div>
-          <p class="card-desc">
-            The Argentine commerce MCP server behind the Velora demo (no real customers): AFIP/ARCA
-            invoicing and MercadoPago integrations, logistics (sandbox), catalog and WhatsApp behind one
-            authenticated, per-tenant HMAC endpoint. The repository holds the public
-            manifest and docs; a public demo endpoint runs at tools.somosvelora.com.
-          </p>
-          <div class="card-links">
-            <a class="link-arrow" href="https://github.com/crossi-dev/velora-mcp" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </article>
-
-        <article class="card" data-reveal>
-          <div class="card-top">
-            <h3 class="card-title">latam-tools</h3>
-            <span class="badge">MCP registry</span>
-          </div>
-          <p class="card-desc">
-            Nine pure, no-auth tools for AI agents in Argentina (CUIT/CUIL and CBU
-            validation, AFIP QR, IVA split) published as a standalone MCP server manifest
-            over Streamable HTTP.
-          </p>
-          <div class="card-links">
-            <a class="link-arrow" href="https://github.com/crossi-dev/latam-tools" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </article>
-
-        <article class="card" data-reveal>
-          <div class="card-top">
-            <h3 class="card-title">Document Extraction Engine</h3>
-            <span class="badge badge-green"><span class="badge-dot"></span>Live</span>
-          </div>
-          <p class="card-desc">
-            PDF to validated JSON via LLMs on Google Cloud Run, built for a client. Two
-            independent model reads compared field by field to surface disagreement (an
-            optional arbiter model breaks ties), deterministic guardrails on identity
-            numbers and calendar dates to decide what ships, and Zod-validated structured
-            output.
-            30 pull requests merged into the client's repository under PR-only change
-            control, then handed over with a service account, API access and a written
-            business-rules spec.
-          </p>
-          <p class="card-desc">
-            I built its ground truth (48 documents, 1,758 fields verified by hand) and an
-            evaluation harness that scores model and prompt combinations on <strong>accuracy,
-            cost and latency together</strong>. On a
-            13-document benchmark of hard cases, two model setups reached the same 91.2% field
-            accuracy, one of them at one fifth of the cost (US$0.016 against US$0.086 per document). The audit
-            also found the scorer dropped documents the model failed on entirely instead of
-            counting them as errors.
-          </p>
-        </article>
-
-        <article class="card" data-reveal>
-          <div class="card-top">
-            <h3 class="card-title">nanoclaw</h3>
-            <span class="badge">Built · code public</span>
-          </div>
-          <p class="card-desc">
-            A security-focused Microsoft Teams agent over Outlook: mention
-            <span class="mono">@nanoclaw</span> and it reads mail and calendar, drafts
-            emails and creates events. Four agent tools in a Claude tool-use loop of up to
-            6 steps on the Microsoft 365 Agents SDK, with a fail-closed user allow-list, a
-            confirmation gate so no write executes on the first request, untrusted-data
-            envelopes around tool results, recipient validation and secrets in Secret
-            Manager. Built for Cloud Run; not deployed to a shared Teams tenant.
-          </p>
-          <div class="card-links">
-            <a class="link-arrow" href="https://github.com/crossi-dev/nanoclaw" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </article>
-
-        <article class="card" data-reveal>
-          <div class="card-top">
-            <h3 class="card-title">velora-track3</h3>
-            <span class="badge">Google for Startups AI Agents Challenge</span>
-          </div>
-          <p class="card-desc">
-            The multi-agent orchestration layer: a Supervisor plus 8 specialist A2A
-            sub-agents (Ed25519-signed) on Google ADK, Vertex AI and Cloud Run — Velora's
-            Track 3 entry in the Google for Startups AI Agents Challenge.
-          </p>
-          <div class="card-links">
-            <a class="link-arrow" href="https://github.com/crossi-dev/velora-track3" target="_blank" rel="noopener">GitHub ↗</a>
-            <a class="link-arrow" href="https://github.com/crossi-dev" target="_blank" rel="noopener">All repos ↗</a>
-          </div>
-        </article>
-
-        <article class="card" data-reveal>
-          <div class="card-top">
-            <h3 class="card-title">velora-mcp-demo</h3>
-            <span class="badge">Live demo</span>
-          </div>
-          <p class="card-desc">
-            A free, always-on public demo MCP server for Velora: 50 tools over sample data, with side-effecting tools refusing honestly instead of faking results.
-          </p>
-          <div class="card-links">
-            <a class="link-arrow" href="https://github.com/crossi-dev/velora-mcp-demo" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </article>
-
-        <article class="card" data-reveal>
-          <div class="card-top">
-            <h3 class="card-title">Poliza Wizard</h3>
-            <span class="badge">MCP Apps</span>
-          </div>
-          <p class="card-desc">
-            An MCP Apps tool that verifies an Argentine insurance-certificate PDF from your own Claude or ChatGPT. Private repository.
-          </p>
-        </article>
-
-        <article class="card" data-reveal>
-          <div class="card-top">
-            <h3 class="card-title">TradeWinds</h3>
-            <span class="badge">Site</span>
-          </div>
-          <p class="card-desc">
-            A responsive English-language site for a ten-apartment seafront rental in Simpson Bay, St. Maarten, with direct WhatsApp booking.
-          </p>
-          <div class="card-links">
-            <a class="link-arrow" href="/tradewinds/">View site →</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================ STACK ============================ -->
-  <section class="section divider-top" id="stack">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title" data-reveal>Stack &amp; skills</h2>
-        <p class="section-sub" data-reveal>
-          The tools behind the work — from protocol design to deployment.
-        </p>
-      </div>
-
-      <div class="stack-groups">
-        <div class="stack-group" data-reveal>
-          <h3>Cloud &amp; ops</h3>
-          <div class="chips">
-            <span class="chip">AWS (EC2, ECS/Fargate, Lambda, S3, RDS, IAM, Secrets Manager)</span>
-            <span class="chip">Google Cloud Run</span>
-            <span class="chip">Secret Manager</span>
-            <span class="chip">Cloud Build</span>
-            <span class="chip">Cloud Logging</span>
-            <span class="chip">Cloud Tasks/Scheduler</span>
-            <span class="chip">Docker/containers</span>
-            <span class="chip">Git/GitHub</span>
-            <span class="chip">CI/CD</span>
-            <span class="chip">Secrets &amp; credential management</span>
-            <span class="chip">Environment separation</span>
-            <span class="chip">Monitoring</span>
-            <span class="chip">Security review</span>
-            <span class="chip">Cost management</span>
-          </div>
-        </div>
-
-        <div class="stack-group" data-reveal>
-          <h3>AI engineering</h3>
-          <div class="chips">
-            <span class="chip">Anthropic, OpenAI &amp; Gemini LLM APIs</span>
-            <span class="chip">MCP (consumed by Claude, ChatGPT, Gemini)</span>
-            <span class="chip">AI agents</span>
-            <span class="chip">Google ADK</span>
-            <span class="chip">A2A</span>
-            <span class="chip">Vertex AI</span>
-            <span class="chip">Structured outputs</span>
-            <span class="chip">Model evaluation &amp; benchmarking</span>
-            <span class="chip">Prompt/context engineering</span>
-            <span class="chip">Zod</span>
-          </div>
-        </div>
-
-        <div class="stack-group" data-reveal>
-          <h3>Backend &amp; data</h3>
-          <div class="chips">
-            <span class="chip">TypeScript</span>
-            <span class="chip">JavaScript</span>
-            <span class="chip">Node.js</span>
-            <span class="chip">Express</span>
-            <span class="chip">Python</span>
-            <span class="chip">SQL</span>
-            <span class="chip">REST APIs</span>
-            <span class="chip">PostgreSQL</span>
-            <span class="chip">Prisma</span>
-            <span class="chip">Webhooks</span>
-          </div>
-        </div>
-
-        <div class="stack-group" data-reveal>
-          <h3>Frontend</h3>
-          <div class="chips">
-            <span class="chip">React 19</span>
-            <span class="chip">Next.js (App Router)</span>
-            <span class="chip">Vite</span>
-            <span class="chip">Tailwind CSS</span>
-            <span class="chip">shadcn/ui</span>
-            <span class="chip">HTML/CSS</span>
-          </div>
-        </div>
-
-        <div class="stack-group" data-reveal>
-          <h3>How I work</h3>
-          <div class="chips">
-            <span class="chip">Tested, reviewed, deployed</span>
-            <span class="chip">Auth &amp; rate limiting</span>
-            <span class="chip">Multi-tenant isolation</span>
-            <span class="chip">Fluent English</span>
-            <span class="chip">US business hours</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================ BACKGROUND ============================ -->
-  <section class="section divider-top" id="background">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title" data-reveal>Background</h2>
-        <p class="section-sub" data-reveal>
-          Formal training, background, and the proof-of-work behind the build.
-        </p>
-      </div>
-
-      <div class="stack-groups">
-        <div class="stack-group" data-reveal>
-          <h3>Education</h3>
-          <p class="card-desc">
-            <strong>University Technical Degree in Programming</strong> — Universidad Tecnológica Nacional (UTN), 2018–2020.
-          </p>
-          <p class="card-desc">
-            <strong>Sworn Certified Translator of English</strong> — Universidad del
-            Aconcagua, Mendoza (2004–2007). English at a professional, near-native level.
-          </p>
-        </div>
-
-        <div class="stack-group" data-reveal>
-          <h3>Proof of work</h3>
-          <p class="card-desc">
-            <strong>Velora</strong> · 2026. Designed, built, and
-            deployed a multi-agent commerce platform demo end to end on Google Cloud Run
-            (somosvelora.com). A demo with no real customers.
-          </p>
-          <p class="card-desc">
-            <strong>Choreless — Backend Developer</strong> · 2020–2025 · Remote. Shipped and
-            maintained REST APIs in TypeScript and Node.js in a live company codebase, and
-            extended it with MCP servers and AI agent integrations.
-          </p>
-          <p class="card-desc">
-            <strong>Open BSP — Software Engineer, AI</strong> · Sep 2023 – Feb 2025 · Remote
-            (US company). Built backend features and production AI agents for front-desk and
-            customer-service workflows over WhatsApp; processed 2,000+ prescriptions through
-            the production customer-service bot.
-          </p>
-          <p class="card-desc">
-            <strong>Document-extraction engine (client project)</strong> · 2026. Deployed
-            live, with an evaluation harness measuring accuracy, cost and latency together.
-          </p>
-        </div>
-
-        <div class="stack-group" data-reveal>
-          <h3>Contest entry</h3>
-          <p class="card-desc">
-            Velora was entered in the <strong>Google for Startups AI Agents Challenge</strong>
-            (Track 3, 2026), built on Google ADK, the A2A protocol, Gemini, and Cloud Run.
-          </p>
-        </div>
-
-        <div class="stack-group" data-reveal>
-          <h3>Specialization</h3>
-          <p class="card-desc">
-            AI engineering methodology — Anthropic's official agent guidance and Google-style
-            code review (one change per review, independent reviewer); authors Claude Code
-            skills built from Anthropic and Google official documentation.
-          </p>
-        </div>
-
-        <div class="stack-group" data-reveal>
-          <h3>How I build</h3>
-          <p class="card-desc">
-            Claude Code as a first-class workflow: specification, generation, rigorous
-            review, and testing. It's how one developer shipped a
-            demo MCP platform with a 50-tool public endpoint. I direct; the AI executes.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================ CONTACT ============================ -->
-  <section class="section contact" id="contact">
-    <div class="wrap contact-inner">
-      <p class="eyebrow on-dark" data-reveal style="margin-bottom:0">Get in touch</p>
-      <h2 class="contact-title" data-reveal>Open to AI Forward Deployment &amp; AI engineering roles</h2>
-      <p class="contact-sub" data-reveal>
-        If you need AI agents or MCP servers for a workflow where a mistake is expensive and want someone who works
-        side by side with you, ships, and measures whether it actually works — I'd be glad to talk.
-      </p>
-      <div class="hero-actions contact-actions" data-reveal>
-        <a class="btn btn-on-dark" href="mailto:gestiones@somosvelora.com?subject=Let%27s%20talk%20%E2%80%94%20AI%20engineering&amp;body=Hi%20Carlos%2C%0A%0AI%27d%20like%20to%20set%20up%20a%20call.%20Here%20are%20a%20few%20times%20that%20work%20on%20my%20side%3A%0A%0A">Book a call</a>
-        <a class="btn btn-ghost on-dark" href="https://github.com/crossi-dev" target="_blank" rel="noopener">GitHub ↗</a>
-        <button class="btn btn-ghost on-dark copy-email" type="button" data-email="gestiones@somosvelora.com">
-          <span class="copy-label">gestiones@somosvelora.com</span>
-        </button>
-      </div>
-      <p class="contact-meta" data-reveal>
-        <span class="pulse-dot" aria-hidden="true"></span>
-        Available · Remote · US business hours · USD
-      </p>
-    </div>
-  </section>
-
-    </main>
-
-  <!-- ============================ FOOTER ============================ -->
-  <footer>
-    <div class="wrap foot-row">
-      <span>© 2026 Carlos Rossi</span>
-      <span class="sep">·</span>
-      <span>AI Forward Deployment Engineer</span>
-      <span class="sep">·</span>
-      <span>Remote · US business hours</span>
-      <a class="foot-mail" href="mailto:gestiones@somosvelora.com">gestiones@somosvelora.com</a>
-    </div>
-  </footer>
-
-  <!-- ============================ MOTION (progressive enhancement) ============================ -->
-  <script>
-    (function () {
-      var root = document.documentElement;
-      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-      // Copy-email microinteraction (works regardless of motion pref).
-      var copyBtn = document.querySelector(".copy-email");
-      if (copyBtn) {
-        copyBtn.addEventListener("click", function () {
-          var email = copyBtn.getAttribute("data-email");
-          var label = copyBtn.querySelector(".copy-label");
-          var prev = label.textContent;
-          function done() {
-            copyBtn.classList.add("copied");
-            label.textContent = "Copied ✓";
-            setTimeout(function () {
-              copyBtn.classList.remove("copied");
-              label.textContent = prev;
-            }, 1600);
-          }
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(email).then(done, function () {
-              window.location.href = "mailto:" + email;
-            });
-          } else {
-            window.location.href = "mailto:" + email;
-          }
-        });
-      }
-
-      // Sticky-nav frost on scroll (mirrors Velora's Header behavior)
-      var nav = document.getElementById("nav");
-      function onScroll() { nav.classList.toggle("solid", window.scrollY > 8); }
-      window.addEventListener("scroll", onScroll, { passive: true });
-      onScroll();
-
-      if (reduce) return;
-      root.classList.add("js");
-
-      function startMotion() {
-        var hero = Array.prototype.slice.call(document.querySelectorAll("[data-hero]"));
-        var items = Array.prototype.slice.call(document.querySelectorAll("[data-reveal]"));
-
-        if (window.gsap && window.ScrollTrigger) {
-          gsap.registerPlugin(ScrollTrigger);
-
-          // ONE memorable hero moment: a staged, clip-driven lift-in.
-          var tl = gsap.timeline({ defaults: { ease: "power3.out" } });
-          tl.from(hero, {
-            yPercent: 18, opacity: 0, duration: 0.9, stagger: 0.08,
-            onStart: function () { hero.forEach(function (el) { el.classList.add("is-in"); }); }
-          });
-
-          // Restrained, content-aware reveals everywhere else.
-          items.forEach(function (el) {
-            gsap.to(el, {
-              opacity: 1, y: 0, duration: 0.7, ease: "power2.out",
-              scrollTrigger: { trigger: el, start: "top 86%", once: true },
-              onStart: function () { el.classList.add("is-in"); }
-            });
-          });
-        } else {
-          hero.concat(items).forEach(function (el) { el.classList.add("is-in"); });
-        }
-      }
-
-      // Reveal elements start at opacity:0 from first paint, so waiting for
-      // window.load (which waits on the two CDN scripts and every image) left
-      // the whole page blank on a slow connection. Start as soon as the DOM is
-      // parsed, and force everything visible after 2s no matter what — a
-      // failed CDN must never leave the page empty.
-      if (document.readyState !== "loading") startMotion();
-      else document.addEventListener("DOMContentLoaded", startMotion);
-
-      setTimeout(function () {
-        var els = document.querySelectorAll("[data-reveal], [data-hero]");
-        // A stalled tween (e.g. rAF paused while the tab is backgrounded) keeps
-        // writing inline opacity/transform, silently undoing this failsafe.
-        // Kill any in-flight tweens on these elements first so the cleared
-        // styles actually stick.
-        if (window.gsap) gsap.killTweensOf(els);
-        els.forEach(function (el) {
-          el.classList.add("is-in");
-          el.style.opacity = "";
-          el.style.transform = "";
-        });
-      }, 2000);
-    })();
-  </script>
-
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top"><div class="wrap"><nav aria-label="Main">
+<a class="me" href="./">Carlos Rossi</a>
+<a href="#featured">Projects</a>
+<a href="#open-source">Open source</a>
+<a href="#background">Experience</a>
+<a href="#contact">Contact</a>
+<a href="es/" hreflang="es" lang="es">Español</a>
+</nav>
+<div class="hero"><h1>Carlos Rossi</h1>
+<p class="role">AI engineer and full-stack developer. I build AI products end to end and keep them running in production.</p>
+<p class="lede">That means the agents, the app people use, the database underneath and the servers it runs on. Three of my projects are live today: one runs commerce from a chat, one is built for the daily work of a car insurance brokerage, and one reads insurance paperwork.</p>
+<div class="actions"><a class="btn solid" href="#featured">See the projects</a><a class="btn" href="assets/Carlos-Rossi-CV.pdf">Download my CV (PDF)</a><a class="btn" href="https://github.com/crossi-dev">GitHub</a></div></div>
+<div class="days"><svg class="long" viewBox="0 0 1070 196" role="img" aria-label="Calendar from March 4, 2026 to December 22, 2026. 178 of 294 days have commits."><text x="0" y="15">Mar</text><text x="125" y="15">Apr</text><text x="225" y="15">May</text><text x="325" y="15">Jun</text><text x="450" y="15">Jul</text><text x="550" y="15">Aug</text><text x="675" y="15">Sep</text><text x="775" y="15">Oct</text><text x="875" y="15">Nov</text><text x="1000" y="15">Dec</text><rect x="0" y="76" width="20" height="20" rx="4" fill="var(--other)"/><rect x="0" y="101" width="20" height="20" rx="4" fill="var(--other)"/><rect x="0" y="126" width="20" height="20" rx="4" fill="var(--other)"/><rect x="0" y="151" width="20" height="20" rx="4" fill="var(--other)"/><rect x="0" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="25" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="25" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="25" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="25" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="25" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="25" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="25" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="50" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="50" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="50" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="50" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="50" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="50" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="50" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="75" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="75" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="75" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="75" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="75" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="75" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="75" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="100" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="100" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="100" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="100" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="100" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="100" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="100" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="125" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="125" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="125" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="125" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="125" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="125" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="125" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="150" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="150" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="175" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="175" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="175" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="175" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="175" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="175" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="175" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="200" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="200" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="200" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="200" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="200" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="200" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="200" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="225" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="225" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="225" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="225" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="225" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="225" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="225" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="250" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="250" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="250" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="250" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="250" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="250" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="250" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="275" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="275" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="275" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="275" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="275" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="275" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="275" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="300" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="300" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="300" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="300" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="300" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="300" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="300" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="325" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="325" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="325" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="325" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="325" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="325" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="325" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="350" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="350" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="350" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="350" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="350" y="126" width="20" height="20" rx="4" fill="var(--other)"/><rect x="350" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="350" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="375" y="26" width="20" height="20" rx="4" fill="var(--other)"/><rect x="375" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="375" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="375" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="375" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="375" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="375" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="400" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="400" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="400" y="76" width="20" height="20" rx="4" fill="var(--other)"/><rect x="400" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="400" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="400" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="400" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="425" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="425" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="425" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="425" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="425" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="425" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="425" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="450" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="450" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="450" y="76" width="20" height="20" rx="4" fill="var(--other)"/><rect x="450" y="101" width="20" height="20" rx="4" fill="var(--other)"/><rect x="450" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="450" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="450" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="475" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="475" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="475" y="76" width="20" height="20" rx="4" fill="var(--other)"/><rect x="475" y="101" width="20" height="20" rx="4" fill="var(--other)"/><rect x="475" y="126" width="20" height="20" rx="4" fill="var(--other)"/><rect x="475" y="151" width="20" height="20" rx="4" fill="var(--other)"/><rect x="475" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="500" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="500" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="500" y="76" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="500" y="101" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="500" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="500" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="500" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="525" y="26" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="525" y="51" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="525" y="76" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="525" y="101" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="525" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="525" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="525" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="550" y="26" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="550" y="51" width="20" height="20" rx="4" fill="var(--other)"/><rect x="550" y="76" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="550" y="101" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="550" y="126" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="550" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="550" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="575" y="26" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="575" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="575" y="76" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="575" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="575" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="575" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="575" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="600" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="600" y="51" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="600" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="600" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="600" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="600" y="151" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="600" y="176" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="625" y="26" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="625" y="51" width="20" height="20" rx="4" fill="var(--other)"/><rect x="625" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="625" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="625" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="625" y="151" width="20" height="20" rx="4" fill="var(--other)"/><rect x="625" y="176" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="650" y="26" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="650" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="650" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="650" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="650" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="650" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="650" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="675" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="675" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="675" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="675" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="675" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="675" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="675" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="700" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="700" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="700" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="700" y="101" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="700" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="700" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="700" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="725" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="725" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="725" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="725" y="101" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="725" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="725" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="725" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="750" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="750" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="750" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="750" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="750" y="126" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="750" y="151" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="750" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="775" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="775" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="775" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="775" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="775" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="775" y="151" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="775" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="800" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="800" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="800" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="800" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="800" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="800" y="151" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="800" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="825" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="825" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="825" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="825" y="101" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="825" y="126" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="825" y="151" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="825" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="850" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="850" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="850" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="850" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="850" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="850" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="850" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="875" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="875" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="875" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="875" y="101" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="875" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="875" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="875" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="900" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="900" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="900" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="900" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="900" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="900" y="151" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="900" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="925" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="925" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="925" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="925" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="925" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="925" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="925" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="950" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="950" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="950" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="950" y="101" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="950" y="126" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="950" y="151" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="950" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="975" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="975" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="975" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="975" y="101" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="975" y="126" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="975" y="151" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="975" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="1000" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="1000" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="1000" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="1000" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="1000" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="1000" y="151" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="1000" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="1025" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="1025" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="1025" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="1025" y="101" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="1025" y="126" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="1025" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="1025" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="1050" y="26" width="20" height="20" rx="4" fill="var(--game)"/><rect x="1050" y="51" width="20" height="20" rx="4" fill="var(--readers)"/></svg><svg class="half" viewBox="0 0 520 196" role="img" aria-label="Calendar from March 4, 2026 to December 22, 2026. 178 of 294 days have commits."><text x="0" y="15">Mar</text><text x="125" y="15">Apr</text><text x="225" y="15">May</text><text x="325" y="15">Jun</text><text x="450" y="15">Jul</text><rect x="0" y="76" width="20" height="20" rx="4" fill="var(--other)"/><rect x="0" y="101" width="20" height="20" rx="4" fill="var(--other)"/><rect x="0" y="126" width="20" height="20" rx="4" fill="var(--other)"/><rect x="0" y="151" width="20" height="20" rx="4" fill="var(--other)"/><rect x="0" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="25" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="25" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="25" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="25" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="25" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="25" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="25" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="50" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="50" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="50" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="50" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="50" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="50" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="50" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="75" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="75" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="75" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="75" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="75" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="75" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="75" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="100" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="100" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="100" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="100" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="100" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="100" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="100" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="125" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="125" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="125" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="125" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="125" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="125" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="125" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="150" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="150" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="175" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="175" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="175" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="175" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="175" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="175" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="175" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="200" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="200" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="200" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="200" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="200" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="200" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="200" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="225" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="225" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="225" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="225" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="225" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="225" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="225" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="250" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="250" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="250" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="250" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="250" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="250" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="250" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="275" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="275" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="275" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="275" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="275" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="275" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="275" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="300" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="300" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="300" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="300" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="300" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="300" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="300" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="325" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="325" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="325" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="325" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="325" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="325" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="325" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="350" y="26" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="350" y="51" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="350" y="76" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="350" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="350" y="126" width="20" height="20" rx="4" fill="var(--other)"/><rect x="350" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="350" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="375" y="26" width="20" height="20" rx="4" fill="var(--other)"/><rect x="375" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="375" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="375" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="375" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="375" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="375" y="176" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="400" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="400" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="400" y="76" width="20" height="20" rx="4" fill="var(--other)"/><rect x="400" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="400" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="400" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="400" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="425" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="425" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="425" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="425" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="425" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="425" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="425" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="450" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="450" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="450" y="76" width="20" height="20" rx="4" fill="var(--other)"/><rect x="450" y="101" width="20" height="20" rx="4" fill="var(--other)"/><rect x="450" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="450" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="450" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="475" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="475" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="475" y="76" width="20" height="20" rx="4" fill="var(--other)"/><rect x="475" y="101" width="20" height="20" rx="4" fill="var(--other)"/><rect x="475" y="126" width="20" height="20" rx="4" fill="var(--other)"/><rect x="475" y="151" width="20" height="20" rx="4" fill="var(--other)"/><rect x="475" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="500" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="500" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="500" y="76" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="500" y="101" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="500" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="500" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="500" y="176" width="20" height="20" rx="4" fill="var(--velora)"/></svg><svg class="half" viewBox="0 0 545 196" role="img" aria-label="Calendar from March 4, 2026 to December 22, 2026. 178 of 294 days have commits."><text x="25" y="15">Aug</text><text x="150" y="15">Sep</text><text x="250" y="15">Oct</text><text x="350" y="15">Nov</text><text x="475" y="15">Dec</text><rect x="0" y="26" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="0" y="51" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="0" y="76" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="0" y="101" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="0" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="0" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="0" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="25" y="26" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="25" y="51" width="20" height="20" rx="4" fill="var(--other)"/><rect x="25" y="76" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="25" y="101" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="25" y="126" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="25" y="151" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="25" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="50" y="26" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="50" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="50" y="76" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="50" y="101" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="50" y="126" width="20" height="20" rx="4" fill="var(--velora)"/><rect x="50" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="50" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="75" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="75" y="51" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="75" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="75" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="75" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="75" y="151" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="75" y="176" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="100" y="26" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="100" y="51" width="20" height="20" rx="4" fill="var(--other)"/><rect x="100" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="100" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="100" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="100" y="151" width="20" height="20" rx="4" fill="var(--other)"/><rect x="100" y="176" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="125" y="26" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="125" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="125" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="125" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="125" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="125" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="125" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="150" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="175" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="175" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="175" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="175" y="101" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="175" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="175" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="175" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="200" y="26" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="200" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="200" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="200" y="101" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="200" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="200" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="200" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="225" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="225" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="225" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="225" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="225" y="126" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="225" y="151" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="225" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="250" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="250" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="250" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="250" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="250" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="250" y="151" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="250" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="275" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="275" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="275" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="275" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="275" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="275" y="151" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="275" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="300" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="300" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="300" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="300" y="101" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="300" y="126" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="300" y="151" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="300" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="325" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="325" y="51" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="325" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="325" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="325" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="325" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="325" y="176" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="350" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="350" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="350" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="350" y="101" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="350" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="350" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="350" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="375" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="375" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="375" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="375" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="375" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="375" y="151" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="375" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="400" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="400" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="400" y="76" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="400" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="400" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="400" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="400" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="425" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="425" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="425" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="425" y="101" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="425" y="126" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="425" y="151" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="425" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="450" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="450" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="450" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="450" y="101" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="450" y="126" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="450" y="151" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="450" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="475" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="475" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="475" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="475" y="101" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="475" y="126" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="475" y="151" width="20" height="20" rx="4" fill="var(--readers)"/><rect x="475" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="500" y="26" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="500" y="51" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="500" y="76" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="500" y="101" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="500" y="126" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="500" y="151" width="20" height="20" rx="4" fill="#fff" fill-opacity=".13"/><rect x="500" y="176" width="20" height="20" rx="4" fill="var(--mapp)"/><rect x="525" y="26" width="20" height="20" rx="4" fill="var(--game)"/><rect x="525" y="51" width="20" height="20" rx="4" fill="var(--readers)"/></svg>
+<ul class="key"><li><i style="background:var(--velora)"></i>Velora</li><li><i style="background:var(--mapp)"></i>Mapp AI Autos</li><li><i style="background:var(--readers)"></i>Document readers</li><li><i style="background:var(--game)"></i>Planet Escaper</li><li><i style="background:var(--other)"></i>Other projects</li></ul>
+<ul class="nums"><li><b>178</b> <span>days with commits since March 4</span></li><li><b>40 of 43</b> <span>weeks with commits</span></li><li><b>53</b> <span>of those days were a Saturday or a Sunday</span></li><li><b>116</b> <span>of them have ten hours or more between the first commit and the last</span></li></ul>
+<p class="how">That is 8,614 commits in all, and the longest run was 20 days in a row, from May 2 to 21. Each square is a day between March 4, 2026 and December 22, 2026, in the color of the project with the most commits that day. I counted only my own commits on the main branch of my repositories, without merges, bots or duplicates. The code is written with Claude Code, and that explains the pace.</p>
+</div></div></header>
+<main id="main">
+<div id="featured"><section class="proj" id="work" style="--c:var(--velora)"><div class="wrap"><div class="text">
+<h2>Velora</h2><p class="meta">Founder and sole developer. Live in production on Google Cloud.</p><p>I built Velora on my own, to show what commerce run by agents can do from end to end. You write one message, and a team of agents takes it from the catalog to the sale, the payment link, the invoice and the shipment.</p>
+<ul class="points"><li>A supervisor coordinates eight specialist agents, and each one signs its messages.</li><li>Claude, ChatGPT and Gemini can run the same shop through an MCP server with 61 live tools.</li><li>Web app, database and integrations with MercadoPago, ARCA invoicing and WhatsApp.</li><li>Try it without an account: <a href="https://github.com/crossi-dev/velora-mcp-demo">velora-mcp-demo</a> is a public server with 50 of its tools over sample data.</li><li>Read the code: <a href="https://github.com/crossi-dev/velora-track3">velora-track3</a> is the agent layer as I entered it in the Google for Startups AI Agents Challenge, Track 3, in June 2026.</li></ul>
+<p class="effort">249,499 lines of code, tests included. 4,132 commits on 88 days since March 2026.</p><p class="links"><a class="more" href="velora/">How Velora is built</a><a class="more" href="https://somosvelora.com">somosvelora.com</a></p></div>
+<figure class="pic"><p class="bubble">Sold two backpacks to Ana. Send her the payment link.</p>
+<ol class="flow"><li><b>Catalog</b><span>Finds the product, its price and the stock</span></li><li><b>Sales</b><span>Registers the sale and updates the stock</span></li><li><b>Payments</b><span>Creates a MercadoPago link</span></li><li><b>Messages</b><span>Sends it to Ana on WhatsApp</span></li><li><b>Invoicing</b><span>Prepares the ARCA electronic invoice</span></li><li><b>Shipping</b><span>Quotes and prepares the delivery</span></li></ol>
+<figcaption>What one message sets in motion. Illustration with sample data.</figcaption></figure></div></section><section class="proj" id="mapp" style="--c:var(--mapp)"><div class="wrap"><div class="text">
+<h2>Mapp AI Autos</h2><p class="meta">At Insursoft. Live in production. Private code.</p><p>Mapp is a team of Claude agents built for the daily work of a car insurance brokerage. The broker asks for a task in a chat, in plain words.</p>
+<ul class="points"><li>Quotes, policies, renewals, collections and claims.</li><li>By web chat and by WhatsApp.</li><li>Every write an agent makes waits for a person to confirm it.</li><li>I build it side by side with a broker.</li></ul>
+<p class="effort">289,385 lines of code, tests included. 3,958 commits on 65 days since September 2026.</p><p class="links"><a class="more" href="mapp-ai-autos/">More about Mapp</a></p></div>
+<figure class="pic"><p class="bubble">Renew the policy on Laura's Corolla.</p>
+<div class="card ask"><b>Policy renewal</b>
+<dl><dt>Vehicle</dt><dd>Toyota Corolla 2020</dd><dt>Coverage</dt><dd>Comprehensive</dd><dt>Starts</dt><dd>January 15, 2027</dd></dl></div>
+<figcaption>A request in plain words becomes a policy task. Illustration with sample data.</figcaption></figure></div></section><section class="proj" id="readers" style="--c:var(--readers)"><div class="wrap"><div class="text">
+<h2>Document readers</h2><p class="meta">Main developer, at Insursoft. Live in production. Private code.</p><p>One engine that reads insurance and criminal-record certificates. A PDF goes in, and data comes out for another system to use.</p>
+<ul class="points"><li>Insurance certificates and policies.</li><li>Criminal-record certificates.</li></ul>
+<p class="effort">13,215 lines of code, tests included. 299 commits on 27 days since July 2026.</p><p class="links"><a class="more" href="document-readers/">More about the readers</a></p></div>
+<figure class="pic"><div class="read"><div class="sheet" aria-hidden="true"><i style="width:62%"></i><i style="width:88%"></i><i class=hit style="width:48%"></i><i style="width:80%"></i><i class=hit style="width:70%"></i><i style="width:92%"></i><i class=hit style="width:56%"></i><i style="width:84%"></i><i style="width:66%"></i><i style="width:78%"></i><i style="width:40%"></i><i style="width:90%"></i><i style="width:72%"></i><i style="width:84%"></i><i style="width:54%"></i></div>
+<ul class="out"><li><span>Policy number</span><b>0004-118203</b></li><li><span>Valid from</span><b>2026-08-01</b></li><li><span>Valid until</span><b>2027-08-01</b></li><li><span>Tax ID of the insured</span><b>20-11111111-2</b></li></ul></div>
+<figcaption>A PDF goes in, data comes out. Illustration with sample data.</figcaption></figure></div></section><section class="proj" id="game" style="--c:var(--game)"><div class="wrap"><div class="text">
+<h2>Planet Escaper</h2><p class="meta">Personal project, in development and already playable.</p><p>A turn-based RPG for the browser. Four half-machine heroes climb a tower of five levels to catch the last ship.</p>
+<ul class="points"><li>Dice, critical hits, hidden weak spots, robots that merge from one level to the next, and a final boss.</li><li>Plain JavaScript and canvas, with no game engine. The pixel art is drawn by code and the music is original.</li><li>Simulated battles tune the difficulty of each level.</li></ul>
+<p class="effort">About 23,000 lines, 17,000 of them tests.</p><p class="links"><a class="more" href="planet-escaper/">Watch the video</a><a class="more" href="https://planet-escaper.netlify.app">Play it, in Spanish</a></p></div>
+<figure class="pic pix"><img src="assets/planet-escaper-title.webp" width="1200" height="590" loading="lazy" alt="Title screen: four small heroes on a rooftop look at a lit tower with a rocket on top, at night."><figcaption>The title screen, drawn by the game itself.</figcaption></figure></div></section></div><section class="sec soft" id="size"><div class="wrap"><h2>Lines of code</h2>
+<p class="intro">The solid part of each bar is the app, and the striped part is its tests.</p><ul class="bars"><li style="--c:var(--velora)"><div><h3>Velora</h3><b>249,499</b></div><div class="bar" aria-hidden="true"><i class="app" style="width:60.07%"></i><i class="tst" style="width:26.15%"></i></div>
+<p>173,836 of app and 75,663 of tests</p></li><li style="--c:var(--mapp)"><div><h3>Mapp AI Autos</h3><b>289,385</b></div><div class="bar" aria-hidden="true"><i class="app" style="width:21.44%"></i><i class="tst" style="width:78.56%"></i></div>
+<p>62,046 of app and 227,339 of tests</p></li><li style="--c:var(--readers)"><div><h3>Document readers</h3><b>13,215</b></div><div class="bar" aria-hidden="true"><i class="app" style="width:2.30%"></i><i class="tst" style="width:2.27%"></i></div>
+<p>6,648 of app and 6,567 of tests. A team project: I wrote about 60%.</p></li></ul></div></section><section class="sec" id="open-source"><div class="wrap"><h2>Open source</h2>
+<p class="intro">16 pull requests merged into other people's projects in 2026, three of them in Mastra, the TypeScript agent framework.</p><ul class="rows"><li><div><h3>Mastra</h3></div><div>Three fixes for crashes. Two limit how much error output the command line keeps in memory (<a href="https://github.com/mastra-ai/mastra/pull/19604">#19604</a>, <a href="https://github.com/mastra-ai/mastra/pull/19675">#19675</a>), and one stops the libSQL storage layer from failing on deeply nested data (<a href="https://github.com/mastra-ai/mastra/pull/19610">#19610</a>).</div></li><li><div><h3>13 more projects</h3></div><div><p class="prs" style="margin-top:0"><a href="https://github.com/punkpeye/fastmcp/pull/295">FastMCP</a><a href="https://github.com/elie222/inbox-zero/pull/2841">Inbox Zero</a><a href="https://github.com/dgtlmoon/changedetection.io/pull/4220">changedetection.io</a><a href="https://github.com/lukevella/rallly/pull/2436">Rallly</a><a href="https://github.com/formkit/tempo/pull/84">Tempo</a><a href="https://github.com/next-safe-action/next-safe-action/pull/460">next-safe-action</a><a href="https://github.com/0xMassi/webclaw/pull/59">webclaw</a><a href="https://github.com/orhun/halp/pull/403">halp</a><a href="https://github.com/tconbeer/textual-fastdatatable/pull/153">textual-fastdatatable</a><a href="https://github.com/velobase/velobase-harness/pull/31">velobase-harness</a><a href="https://github.com/3-Common/sdk/pull/98">3-Common SDK</a><a href="https://github.com/relaticle/relaticle/pull/352">Relaticle</a><a href="https://github.com/relaticle/custom-fields/pull/167">custom-fields</a></p></div></li></ul></div></section><section class="sec soft" id="shipped"><div class="wrap"><h2>Other projects</h2><ul class="rows"><li><div><h3><a href="https://github.com/crossi-dev/nanoclaw">nanoclaw</a></h3></div><div>A Microsoft Teams bot that reads Outlook mail and calendar, and asks before it sends or books anything. TypeScript and Claude.</div></li><li><div><h3><a href="https://github.com/crossi-dev/latam-tools">latam-tools</a></h3></div><div>Nine free MCP tools for Argentine tax IDs, bank accounts, VAT and invoices.</div></li></ul></div></section><section class="sec" id="background"><div class="wrap"><h2>Experience</h2><ul class="rows"><li><div><h3>Insursoft</h3><p>Forward Deployed Engineer<br>2025 to present, remote</p></div><div>I build Mapp AI Autos side by side with a car insurance broker, and the document readers. I also run them in production on Google Cloud.</div></li><li><div><h3>Choreless</h3><p>Main Developer, full stack<br>2020 to 2025, remote</p></div><div>I shipped and maintained REST APIs in TypeScript and Node.js in a live company codebase, and later added MCP servers and AI agent integrations to it.</div></li><li><div><h3>Open BSP</h3><p>Prompt Engineer<br>September 2023 to February 2025, alongside Choreless</p></div><div>AI agents over WhatsApp for a US company. The bot processed more than 2,000 prescriptions from live users, and I corrected its prompt from the failures it logged.</div></li><li><div><h3>Education</h3></div><div>Technical Degree in Programming, Universidad Tecnológica Nacional (UTN), 2020.<br>Sworn Certified Translator of English, Universidad del Aconcagua, 2007. Spanish is my first language.</div></li></ul></div></section><section class="sec soft" id="stack"><div class="wrap"><h2>What I work with</h2><ul class="rows"><li><div><h3>Agents</h3></div><div>Claude, Gemini and OpenAI APIs, MCP, A2A, Google ADK, Vertex AI, evaluation against real models, Claude Code</div></li><li><div><h3>Product</h3></div><div>TypeScript, Node.js, React 19, Next.js, Express, Tailwind CSS, PostgreSQL, Prisma, SQLite, Zod</div></li><li><div><h3>Running it</h3></div><div>Google Cloud, Cloud Run, Docker, Linux, CI/CD, automated tests, Playwright, monitoring</div></li></ul></div></section>
+</main>
+<footer class="end" id="contact"><div class="wrap">
+<h2>Let's talk</h2>
+<p class="lede">I'm looking for a team that builds products with AI and wants someone who takes them all the way to production. I'm in Mendoza, Argentina (GMT-3), and I work US business hours, remotely.</p>
+<div class="actions"><a class="btn solid" href="mailto:gestiones@somosvelora.com">gestiones@somosvelora.com</a><a class="btn" href="assets/Carlos-Rossi-CV.pdf">Download my CV (PDF)</a></div>
+<div class="foot"><span>© 2026 Carlos Rossi</span><a href="https://github.com/crossi-dev">GitHub</a><a href="./">Home</a></div>
+</div></footer>
 </body>
 </html>
