@@ -34,6 +34,7 @@ def home(m, up):
 
 def mapp(m):
     t, n, day, p = m.t, m.n, m.day, m.P["mapp"]
+    up = "../" if m.L == "en" else "../../"
     m.case("mapp-ai-autos", "mapp", "mapp", "Mapp AI Autos", t("A team of agents built for the daily work of a car insurance brokerage.", "Un equipo de agentes hecho para el trabajo diario de un productor de seguros de autos."),
       [(t("My role","Mi rol"), t("Forward Deployed Engineer at Insursoft","Forward Deployed Engineer en Insursoft")), (t("Status","Estado"), t("Live in production","En producción")),
        (t("Code","Código"), t("Private","Privado")), (t("Since","Desde"), m.month(p['first']))],
@@ -44,7 +45,10 @@ def mapp(m):
       pic_mapp(m),
       [(t("AI","IA"), t("Claude API", "API de Claude")), (t("App","Aplicación"), "TypeScript, Node.js, React"), (t("Running it","Operación"), "Google Cloud")],
       [], "", t("A team of Claude agents for a car insurance brokerage, built at Insursoft: what it does, my role and the counted work.", "Un equipo de agentes de Claude para un productor de seguros de autos, hecho en Insursoft: qué hace, mi rol y el trabajo contado."),
-      ("document-readers", t("Document readers", "Lectores de documentos")))
+      ("document-readers", t("Document readers", "Lectores de documentos")),
+      film=m.video("mapp-ai-autos", up, t("Mapp AI Autos in one minute and five seconds, without sound", "Mapp AI Autos en un minuto y cinco segundos, sin sonido"),
+        t("1:05, no sound, captions on screen. Recorded on a local copy with the AI model switched off: the renewal runs on forms and rules. The broker, the clients, the plates, the policies and the insurer are invented.",
+          "1:05, sin sonido, con textos en pantalla. Grabado en una copia local con el modelo de IA apagado: la renovación usa formularios y reglas. El productor, los clientes, las patentes, las pólizas y la aseguradora son inventados.")))
 
 def readers(m):
     t, n, day, p = m.t, m.n, m.day, m.P["lectores"]
